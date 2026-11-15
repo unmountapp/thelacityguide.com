@@ -8,30 +8,53 @@
 <url><loc>https://thelacityguide.com/disclosure/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
 <url><loc>https://thelacityguide.com/advertise/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://thelacityguide.com/media-kit/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://thelacityguide.com/blog/</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+<!-- Blog Index -->
+<url><loc>https://thelacityguide.com/blog/</loc><lastmod>2026-11-15</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+
+<!-- Blog Posts — Original -->
 <url><loc>https://thelacityguide.com/blog/how-to-buy-la28-olympics-tickets-2027.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/blog/la28-opening-closing-ceremony-guide.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/blog/accessible-la28-olympics-travel-guide.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/blog/long-beach-la28-olympics-visitor-guide.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/blog/what-to-pack-la28-olympics.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/blog/la28-olympics-schedule-planning-guide.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://thelacityguide.com/blog/where-to-stay-near-sofi-stadium.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://thelacityguide.com/blog/lax-to-venues-transport.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://thelacityguide.com/blog/3-day-la-olympics-itinerary.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://thelacityguide.com/blog/la-olympics-budget-guide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/la-olympics-planning-mistakes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/best-neighborhoods-to-stay.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/santa-monica-vs-downtown-vs-west-hollywood.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/getting-around-la-without-car.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/how-to-get-around-la.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/la28-venue-zones-explained.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/la28-venue-guide.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/restaurants-near-sofi-stadium.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://thelacityguide.com/blog/things-to-do-between-olympic-events.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://thelacityguide.com/blog/family-friendly-la-olympics-itinerary.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://thelacityguide.com/blog/safest-areas-to-stay-for-la-olympics-families.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/best-neighborhoods-for-first-time-la-olympics-visitors.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/blog/where-to-stay-by-la28-venue-zone.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://thelacityguide.com/blog/where-to-stay-near-sofi-stadium.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://thelacityguide.com/blog/lax-to-venues-transport.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://thelacityguide.com/blog/3-day-la-olympics-itinerary.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://thelacityguide.com/blog/la-olympics-budget-guide.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/la-olympics-planning-mistakes.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/best-neighborhoods-to-stay.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/santa-monica-vs-downtown-vs-west-hollywood.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/getting-around-la-without-car.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/how-to-get-around-la.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/la28-venue-zones-explained.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/la28-venue-guide.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/restaurants-near-sofi-stadium.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://thelacityguide.com/blog/things-to-do-between-olympic-events.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://thelacityguide.com/blog/family-friendly-la-olympics-itinerary.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://thelacityguide.com/blog/safest-areas-to-stay-for-la-olympics-families.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/best-neighborhoods-for-first-time-la-olympics-visitors.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/where-to-stay-by-la28-venue-zone.html</loc><lastmod>2026-09-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+
+<!-- Blog Posts — October 2026 batch -->
+<url><loc>https://thelacityguide.com/blog/best-things-to-do-in-la-for-first-time-visitors.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://thelacityguide.com/blog/koreatown-food-guide-la.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/day-trips-from-la-during-olympics.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/la-weather-july-august-guide.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://thelacityguide.com/blog/best-beaches-in-los-angeles.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/la-food-scene-guide-visitors.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/la-museums-art-culture-guide.html</loc><lastmod>2026-10-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+<!-- Blog Posts — November 2026 batch -->
+<url><loc>https://thelacityguide.com/blog/la-nightlife-guide-visitors.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/hollywood-boulevard-visitor-guide.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/best-shopping-in-los-angeles.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/solo-travel-la-olympics-guide.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://thelacityguide.com/blog/international-visitor-tips-la-2028.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<url><loc>https://thelacityguide.com/blog/la-hiking-trails-outdoors-guide.html</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+<!-- Venues -->
 <url><loc>https://thelacityguide.com/venues/sofi-stadium.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/venues/crypto-arena.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/venues/ucla-campus.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -41,6 +64,8 @@
 <url><loc>https://thelacityguide.com/venues/long-beach-arena.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/venues/santa-anita-park.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/venues/el-dorado-park.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+<!-- Neighborhoods -->
 <url><loc>https://thelacityguide.com/neighborhoods/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/neighborhoods/downtown-la.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/neighborhoods/hollywood.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -49,10 +74,14 @@
 <url><loc>https://thelacityguide.com/neighborhoods/pasadena.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/neighborhoods/inglewood.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/neighborhoods/long-beach.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+<!-- Transport -->
 <url><loc>https://thelacityguide.com/transport/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/transport/metro.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/transport/lax-airport.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/transport/rideshare.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+<!-- International -->
 <url><loc>https://thelacityguide.com/international/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/international/uk.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/international/australia.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>

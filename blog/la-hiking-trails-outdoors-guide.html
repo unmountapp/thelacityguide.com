@@ -201,6 +201,38 @@
     <p>Email us at <a href="mailto:hello@thelacityguide.com" style="color:var(--gold)">hello@thelacityguide.com</a> — we're happy to suggest a hike based on your fitness level, venue location, and available time.</p>
   </div>
 
+
+  <section class="related-articles">
+    <h2 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--text-primary);margin:0 0 24px;">Related Articles</h2>
+    <div class="related-grid">
+    <a href="/blog/la-weather-july-august-guide.html" class="related-card">
+      <span class="badge badge-blue" style="font-size:0.72rem;padding:2px 8px;">Weather</span>
+      <span class="related-title">LA Weather Guide: July & August for 2028 Visitors</span>
+    </a>
+    <a href="/blog/best-beaches-in-los-angeles.html" class="related-card">
+      <span class="badge badge-blue" style="font-size:0.72rem;padding:2px 8px;">Beaches</span>
+      <span class="related-title">Best Beaches in Los Angeles</span>
+    </a>
+    <a href="/blog/day-trips-from-la-during-olympics.html" class="related-card">
+      <span class="badge badge-blue" style="font-size:0.72rem;padding:2px 8px;">Day Trips</span>
+      <span class="related-title">Best Day Trips from LA During the Olympics</span>
+    </a>
+    <a href="/blog/best-things-to-do-in-la-for-first-time-visitors.html" class="related-card">
+      <span class="badge badge-blue" style="font-size:0.72rem;padding:2px 8px;">Sightseeing</span>
+      <span class="related-title">Best Things to Do in LA for First-Time Visitors</span>
+    </a>
+    </div>
+  </section>
+
+  <style>
+    .related-articles { border-top: 1px solid var(--border); padding-top: 48px; margin-top: 48px; }
+    .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 580px) { .related-grid { grid-template-columns: 1fr; } }
+    .related-card { display: flex; flex-direction: column; gap: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; text-decoration: none; transition: border-color 0.2s; }
+    .related-card:hover { border-color: var(--gold); }
+    .related-title { font-size: 0.95rem; font-weight: 500; color: var(--text-primary); line-height: 1.4; }
+  </style>
+
 </main>
 
 <footer class="site-footer">
