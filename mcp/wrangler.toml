@@ -1,0 +1,23 @@
+name = "la28-agent-kit"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Deploy to: https://la28-agent-kit.thelacityguide.workers.dev
+# Custom domain (after setup): https://mcp.thelacityguide.com
+
+[build]
+command = ""
+
+# Production environment
+[env.production]
+name = "la28-agent-kit"
+
+# Routes — once custom domain is set up in Cloudflare dashboard:
+# routes = [
+#   { pattern = "mcp.thelacityguide.com/*", custom_domain = true }
+# ]
+
+[[rules]]
+type = "ESModule"
+globs = ["**/*.js"]

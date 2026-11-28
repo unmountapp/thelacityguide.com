@@ -1,0 +1,27 @@
+{
+  "name": "la28-agent-kit",
+  "version": "1.0.0",
+  "description": "The LA City Guide MCP Server — venue, transport, neighborhood and itinerary data for AI agents covering LA28",
+  "type": "module",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:prod": "wrangler deploy --env production",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "la28",
+    "olympics",
+    "los-angeles",
+    "cloudflare-workers",
+    "travel",
+    "ai-tools"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.95.0"
+  }
+}
