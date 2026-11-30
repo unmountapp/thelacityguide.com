@@ -47,7 +47,7 @@ footer{background:#111;border-top:1px solid #222;padding:40px 24px;margin-top:60
 
 <div class="container">
   <h1>Privacy Policy</h1>
-  <p class="effective">Effective date: June 2026 &nbsp;|&nbsp; Last updated: June 2026</p>
+  <p class="effective">Effective date: June 2026 &nbsp;|&nbsp; Last updated: November 2026</p>
 
   <p>The LA City Guide ("we," "us," or "our") respects your privacy. This Privacy Policy explains what information we collect, how we use it, when we may share it, and what choices you may have when using https://thelacityguide.com/ (the "Site").</p>
 
@@ -101,10 +101,16 @@ footer{background:#111;border-top:1px solid #222;padding:40px 24px;margin-top:60
   <h2>11. External links</h2>
   <p>This Site may link to third-party websites. We are not responsible for the privacy practices or content of those third-party sites.</p>
 
-  <h2>12. Changes to this Privacy Policy</h2>
+  <h2>12. AI agent connector (MCP server)</h2>
+  <p>We run a free connector that lets AI assistants such as Claude look up our venue, transport, neighborhood and itinerary information. Its address is <code>https://la28-agent-kit.thelacityguide.workers.dev/mcp</code>. It needs no account or sign-in and only returns published guide information.</p>
+  <p><strong>What it receives:</strong> only the search terms the assistant sends with each request (for example a venue name, a neighborhood, or a number of travel days). If you describe your trip to the assistant, it may include short details such as dates or group size when it asks for our trip-planning options.</p>
+  <p><strong>What we keep:</strong> we do not store, sell or share these requests, and we do not use them to identify you. The connector runs on Cloudflare Workers, which may keep standard technical request logs (such as IP address and time) for security and reliability under <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>. We do not receive your conversation with the assistant.</p>
+  <p><strong>Links:</strong> links returned by the connector point to thelacityguide.com and include <code>?ref=mcp</code> so we can count, in aggregate, visits that came from AI assistants. Visits to our site are then covered by the rest of this policy.</p>
+
+  <h2>13. Changes to this Privacy Policy</h2>
   <p>We may update this Privacy Policy from time to time. The updated version will be posted on this page with a revised effective date.</p>
 
-  <h2>13. Contact</h2>
+  <h2>14. Contact</h2>
   <p>If you have questions about this Privacy Policy, contact: <a href="mailto:info@thelacityguide.com">info@thelacityguide.com</a></p>
 </div>
 
