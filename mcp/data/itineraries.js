@@ -303,7 +303,7 @@ export const itineraries = {
         afternoon: {
           activity: "Gymnastics at Intuit Dome (Inglewood)",
           transport: "E Line to DTLA, then C Line to Hawthorne/Lennox",
-          booking_url: "https://thelacityguide.com/venues/intuit-dome?ref=mcp"
+          booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp"
         }
       },
       {
@@ -326,7 +326,7 @@ export const itineraries = {
         morning: {
           activity: "Tennis at UCLA, then Westwood village lunch",
           transport: "E Line + Big Blue Bus (or D Line extension by 2028)",
-          booking_url: "https://thelacityguide.com/venues/ucla-campus?ref=mcp"
+          booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp"
         },
         afternoon: {
           activity: "Getty Center (free) for final afternoon",

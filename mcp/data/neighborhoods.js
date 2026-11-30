@@ -13,12 +13,12 @@ export const neighborhoods = {
       budget: { range: "$80–140/night", options: ["Freehand Los Angeles", "DTLA hostels near Arts District"] },
       mid: { range: "$160–280/night", options: ["Westin Bonaventure", "Sheraton Grand", "Ace Hotel DTLA"] },
       luxury: { range: "$350+/night", options: ["The Ritz-Carlton LA LIVE", "JW Marriott LA LIVE", "InterContinental DTLA"] },
-      booking_url: "https://thelacityguide.com/neighborhoods/downtown-la#hotels?ref=mcp"
+      booking_url: "https://thelacityguide.com/neighborhoods/downtown-la?ref=mcp#hotels"
     },
     food_highlights: ["Grand Central Market (8am–10pm, 100+ vendors)", "Little Tokyo (10 min walk)", "Arts District restaurants", "Bestia (book 3 weeks ahead)"],
     nightlife: ["The Perch (rooftop bar, Pershing Square)", "Clifton's (cocktail bar)", "Arts District breweries"],
     top_experiences: [
-      { name: "Grand Central Market", type: "Food Hall", cost: "Free entry", booking_url: "https://thelacityguide.com/blog/la-food-scene-guide-visitors#gcm?ref=mcp" },
+      { name: "Grand Central Market", type: "Food Hall", cost: "Free entry", booking_url: "https://thelacityguide.com/blog/la-food-scene-guide-visitors?ref=mcp#gcm" },
       { name: "The Broad Museum", type: "Contemporary Art", cost: "Free (timed entry)", booking_url: "https://thelacityguide.com/blog/la-museums-art-culture-guide?ref=mcp" },
       { name: "MOCA", type: "Modern Art", cost: "$18", booking_url: "https://thelacityguide.com/blog/la-museums-art-culture-guide?ref=mcp" }
     ],
@@ -39,7 +39,7 @@ export const neighborhoods = {
       budget: { range: "$100–180/night", options: ["HI Santa Monica Hostel ($40 dorm)", "Samesun Santa Monica"] },
       mid: { range: "$220–380/night", options: ["Ambrose Hotel", "Shore Hotel", "Viceroy Santa Monica"] },
       luxury: { range: "$450+/night", options: ["Shutters on the Beach", "Casa del Mar", "Fairmont Miramar"] },
-      booking_url: "https://thelacityguide.com/neighborhoods/venice-santa-monica#hotels?ref=mcp"
+      booking_url: "https://thelacityguide.com/neighborhoods/venice-santa-monica?ref=mcp#hotels"
     },
     food_highlights: ["Broad Street Oyster Co.", "Rustic Canyon Wine Bar", "Gjusta (breakfast/lunch)", "Bay Cities Italian Deli"],
     nightlife: ["Ercoles Bar (dive, 1101 Manhattan Ave)", "The Bungalow at Fairmont", "Main Street bars"],
@@ -66,7 +66,7 @@ export const neighborhoods = {
       budget: { range: "$90–160/night", options: ["Hollywood YMCA", "Mama Shelter Hollywood"] },
       mid: { range: "$170–300/night", options: ["Dream Hollywood", "Kimpton Everly Hotel", "Loews Hollywood"] },
       luxury: { range: "$400+/night", options: ["1 Hotel West Hollywood", "Pendry West Hollywood"] },
-      booking_url: "https://thelacityguide.com/neighborhoods/hollywood#hotels?ref=mcp"
+      booking_url: "https://thelacityguide.com/neighborhoods/hollywood?ref=mcp#hotels"
     },
     food_highlights: ["Musso & Frank Grill (since 1919)", "In-N-Out Hollywood", "Night + Market Song (Thai)", "Taco Zone truck (24hr)"],
     nightlife: ["The Comedy Store", "Laugh Factory", "Whisky a Go Go", "Runyon Canyon at sunrise"],
@@ -93,7 +93,7 @@ export const neighborhoods = {
       budget: { range: "$85–150/night", options: ["Various Korean-owned guesthouses and motels"] },
       mid: { range: "$150–250/night", options: ["The LINE Hotel", "Normandie Hotel"] },
       luxury: { range: "$280–400/night", options: ["The LINE Hotel (top floors)", "Proper Hotel (adjacent)"] },
-      booking_url: "https://thelacityguide.com/neighborhoods/koreatown#hotels?ref=mcp"
+      booking_url: "https://thelacityguide.com/neighborhoods/koreatown?ref=mcp#hotels"
     },
     food_highlights: ["Park's BBQ (best KBBQ in the city)", "Quarters KBBQ (24hr)", "Ham Ji Park (pork soup, 24hr)", "Sun Nong Dan (galbi-jjim)"],
     nightlife: ["Norebang (karaoke) rooms", "POC Bar", "Break Room 86 (bar)"],
@@ -119,7 +119,7 @@ export const neighborhoods = {
       budget: { range: "$90–150/night", options: ["Various airport hotels with free shuttle"] },
       mid: { range: "$150–250/night", options: ["Marriott Los Angeles LAX", "Hilton LA Airport", "Renaissance LAX"] },
       luxury: { range: "$280–420/night", options: ["Westin Los Angeles Airport"] },
-      booking_url: "https://thelacityguide.com/venues/sofi-stadium#hotels?ref=mcp"
+      booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp#hotels"
     },
     food_highlights: ["Hollywood Park dining campus", "Inglewood's Crenshaw Blvd corridor", "Watts Happening (soul food)"],
     nightlife: ["YouTube Theater events", "Kia Forum shows", "Hollywood Park Casino"],
@@ -144,7 +144,7 @@ export const neighborhoods = {
       budget: { range: "$100–170/night", options: ["Courtyard Long Beach", "Residence Inn Long Beach"] },
       mid: { range: "$180–300/night", options: ["Westin Long Beach", "Hyatt Regency Long Beach"] },
       luxury: { range: "$320–500/night", options: ["Hotel Maya (waterfront)", "Renaissance Long Beach"] },
-      booking_url: "https://thelacityguide.com/neighborhoods/long-beach#hotels?ref=mcp"
+      booking_url: "https://thelacityguide.com/neighborhoods/long-beach?ref=mcp#hotels"
     },
     food_highlights: ["Promenade North food hall", "Michael's on Naples (fine dining)", "Long Beach waterfront seafood"],
     nightlife: ["Pine Avenue bars", "Belmont Shore restaurant strip"],
@@ -170,7 +170,7 @@ export const neighborhoods = {
       budget: { range: "$120–200/night", options: ["Pasadena Hotel & Pool"] },
       mid: { range: "$200–350/night", options: ["The Westin Pasadena", "Kimpton Shorebreak Pasadena"] },
       luxury: { range: "$400+/night", options: ["The Langham Huntington Pasadena"] },
-      booking_url: "https://thelacityguide.com/neighborhoods/pasadena#hotels?ref=mcp"
+      booking_url: "https://thelacityguide.com/neighborhoods/pasadena?ref=mcp#hotels"
     },
     food_highlights: ["Pie 'N Burger (1963 diner)", "The Raymond 1886 (fine dining)", "Old Town Pasadena restaurant strip"],
     nightlife: ["Colorado Blvd bars", "Gold Bar (cocktails)"],

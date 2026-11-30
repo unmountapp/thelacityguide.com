@@ -216,8 +216,8 @@ function handleGetItinerary(args) {
 function handleGetTransport(args) {
   const mode = args.mode || 'all';
   const response = {
-    source_url: "https://thelacityguide.com/blog/how-to-get-around-la-during-olympics",
-    _cta: "Full transit guide: https://thelacityguide.com/blog/how-to-get-around-la-during-olympics?ref=mcp"
+    source_url: "https://thelacityguide.com/blog/how-to-get-around-la",
+    _cta: "Full transit guide: https://thelacityguide.com/blog/how-to-get-around-la?ref=mcp"
   };
 
   // Venue-specific routing
@@ -337,9 +337,9 @@ function handleBookConcierge(args) {
     },
     how_to_book: "Email info@thelacityguide.com with your dates, ticket sports, group size, and budget. We'll reply within 24 hours.",
     contact: "info@thelacityguide.com",
-    booking_url: "https://thelacityguide.com/concierge?ref=mcp",
+    booking_url: "https://thelacityguide.com/contact?ref=mcp",
     context: args.needs ? `We noted your needs: "${args.needs}". Please mention this in your email.` : null,
-    source_url: "https://thelacityguide.com/concierge"
+    source_url: "https://thelacityguide.com/contact"
   };
 }
 

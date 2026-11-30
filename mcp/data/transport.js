@@ -74,7 +74,7 @@ export const laxRoutes = {
     description: "LAX FlyAway bus to Union Station (DTLA) — $9.75 one way",
     time: "35–50 min depending on traffic",
     frequency: "Every 30 min, 24/7",
-    booking_url: "https://thelacityguide.com/blog/how-to-get-around-la-during-olympics?ref=mcp"
+    booking_url: "https://thelacityguide.com/blog/how-to-get-around-la?ref=mcp"
   },
   to_sofi: {
     best: "LAX FlyAway to Aviation/LAX, then walk or C Line",
@@ -186,7 +186,7 @@ export function getTransitFromTo(from, to) {
       const times = guide.travel_times;
       for (const [origin, time] of Object.entries(times || {})) {
         if (fromLower.includes(origin.replace('from_', '').replace(/_/g, ' '))) {
-          return { venue: venueId, recommended: guide.recommended, time, source_url: `https://thelacityguide.com/blog/how-to-get-around-la-during-olympics?ref=mcp` };
+          return { venue: venueId, recommended: guide.recommended, time, source_url: `https://thelacityguide.com/blog/how-to-get-around-la?ref=mcp` };
         }
       }
     }

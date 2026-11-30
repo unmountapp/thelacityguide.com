@@ -18,9 +18,9 @@ export const venues = {
     },
     nearby: {
       hotels: [
-        { name: "Marriott Los Angeles LAX", stars: 4, walk: "20 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium#hotels?ref=mcp" },
-        { name: "Hilton Los Angeles Airport", stars: 4, walk: "25 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium#hotels?ref=mcp" },
-        { name: "Renaissance Los Angeles Airport Hotel", stars: 4, walk: "22 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium#hotels?ref=mcp" }
+        { name: "Marriott Los Angeles LAX", stars: 4, walk: "20 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp#hotels" },
+        { name: "Hilton Los Angeles Airport", stars: 4, walk: "25 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp#hotels" },
+        { name: "Renaissance Los Angeles Airport Hotel", stars: 4, walk: "22 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp#hotels" }
       ],
       food: ["In-N-Out Burger (10 min)", "Inglewood Park Casino dining (5 min)", "Crenshaw Blvd restaurant corridor (15 min)"],
       experiences: ["YouTube Theater (adjacent)", "Kia Forum (10 min walk)", "Hollywood Park Casino"]
@@ -51,8 +51,8 @@ export const venues = {
     },
     nearby: {
       hotels: [
-        { name: "Courtyard LA L.A. LIVE", stars: 3, note: "DTLA, 15 min by Metro", booking_url: "https://thelacityguide.com/venues/la-coliseum#hotels?ref=mcp" },
-        { name: "Figueroa Hotel", stars: 3, walk: "12 min", booking_url: "https://thelacityguide.com/venues/la-coliseum#hotels?ref=mcp" }
+        { name: "Courtyard LA L.A. LIVE", stars: 3, note: "DTLA, 15 min by Metro", booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp#hotels" },
+        { name: "Figueroa Hotel", stars: 3, walk: "12 min", booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp#hotels" }
       ],
       food: ["Grand Central Market (15 min by Metro)", "USC Village dining (5 min)", "Chano's Drive-In (10 min)"],
       experiences: ["California Science Center (Space Shuttle Endeavour, free — adjacent)", "Natural History Museum (adjacent)", "IMAX at Science Center"]
@@ -62,7 +62,7 @@ export const venues = {
       "The Coliseum hosted the 1932 and 1984 Olympics — there's real history here",
       "E Line runs frequently from Santa Monica to DTLA — no car needed"
     ],
-    source_url: "https://thelacityguide.com/venues/la-coliseum"
+    source_url: "https://thelacityguide.com/blog/la28-venue-guide"
   },
 
   "crypto-com-arena": {
@@ -83,9 +83,9 @@ export const venues = {
     },
     nearby: {
       hotels: [
-        { name: "JW Marriott / The Ritz-Carlton LA LIVE", stars: 5, walk: "2 min", booking_url: "https://thelacityguide.com/venues/crypto-arena#hotels?ref=mcp" },
-        { name: "Sheraton Grand Los Angeles", stars: 4, walk: "8 min", booking_url: "https://thelacityguide.com/venues/crypto-arena#hotels?ref=mcp" },
-        { name: "Figueroa Hotel", stars: 3, walk: "5 min", booking_url: "https://thelacityguide.com/venues/crypto-arena#hotels?ref=mcp" }
+        { name: "JW Marriott / The Ritz-Carlton LA LIVE", stars: 5, walk: "2 min", booking_url: "https://thelacityguide.com/venues/crypto-arena?ref=mcp#hotels" },
+        { name: "Sheraton Grand Los Angeles", stars: 4, walk: "8 min", booking_url: "https://thelacityguide.com/venues/crypto-arena?ref=mcp#hotels" },
+        { name: "Figueroa Hotel", stars: 3, walk: "5 min", booking_url: "https://thelacityguide.com/venues/crypto-arena?ref=mcp#hotels" }
       ],
       food: ["LA LIVE restaurant row (adjacent)", "Grand Central Market (10 min walk)", "Little Tokyo (15 min walk)"],
       experiences: ["Grammy Museum (LA LIVE, 2 min walk)", "Broad Museum (12 min walk)", "MOCA (15 min walk)"]
@@ -116,9 +116,9 @@ export const venues = {
     },
     nearby: {
       hotels: [
-        { name: "Langham Huntington Pasadena", stars: 5, drive: "10 min", booking_url: "https://thelacityguide.com/venues/rose-bowl#hotels?ref=mcp" },
-        { name: "Westin Pasadena", stars: 4, drive: "8 min", booking_url: "https://thelacityguide.com/venues/rose-bowl#hotels?ref=mcp" },
-        { name: "Kimpton Shorebreak Pasadena", stars: 4, drive: "10 min", booking_url: "https://thelacityguide.com/venues/rose-bowl#hotels?ref=mcp" }
+        { name: "Langham Huntington Pasadena", stars: 5, drive: "10 min", booking_url: "https://thelacityguide.com/venues/rose-bowl?ref=mcp#hotels" },
+        { name: "Westin Pasadena", stars: 4, drive: "8 min", booking_url: "https://thelacityguide.com/venues/rose-bowl?ref=mcp#hotels" },
+        { name: "Kimpton Shorebreak Pasadena", stars: 4, drive: "10 min", booking_url: "https://thelacityguide.com/venues/rose-bowl?ref=mcp#hotels" }
       ],
       food: ["Old Town Pasadena restaurants (15 min drive)", "Fair Oaks Ave dining corridor", "The Raymond 1886 (fine dining, 15 min)"],
       experiences: ["Old Town Pasadena shopping", "Huntington Library & Gardens (20 min)", "Norton Simon Museum (15 min)"]
@@ -148,8 +148,8 @@ export const venues = {
     },
     nearby: {
       hotels: [
-        { name: "Marriott Los Angeles LAX", stars: 4, drive: "10 min", booking_url: "https://thelacityguide.com/venues/intuit-dome#hotels?ref=mcp" },
-        { name: "Renaissance LAX", stars: 4, drive: "12 min", booking_url: "https://thelacityguide.com/venues/intuit-dome#hotels?ref=mcp" }
+        { name: "Marriott Los Angeles LAX", stars: 4, drive: "10 min", booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp#hotels" },
+        { name: "Renaissance LAX", stars: 4, drive: "12 min", booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp#hotels" }
       ],
       food: ["Hollywood Park dining", "SoFi Stadium area food options", "Inglewood restaurant corridor"],
       experiences: ["Adjacent to SoFi Stadium", "YouTube Theater (5 min walk)", "Kia Forum (10 min walk)"]
@@ -159,7 +159,7 @@ export const venues = {
       "Indoor, fully air-conditioned — the best venue for hot days",
       "Share the C Line trip with SoFi Stadium visitors"
     ],
-    source_url: "https://thelacityguide.com/venues/intuit-dome"
+    source_url: "https://thelacityguide.com/blog/la28-venue-guide"
   },
 
   "long-beach-arena": {
@@ -179,9 +179,9 @@ export const venues = {
     },
     nearby: {
       hotels: [
-        { name: "Westin Long Beach", stars: 4, walk: "5 min", booking_url: "https://thelacityguide.com/venues/long-beach-arena#hotels?ref=mcp" },
-        { name: "Hotel Maya Long Beach", stars: 4, walk: "10 min", booking_url: "https://thelacityguide.com/venues/long-beach-arena#hotels?ref=mcp" },
-        { name: "Hyatt Regency Long Beach", stars: 4, walk: "5 min", booking_url: "https://thelacityguide.com/venues/long-beach-arena#hotels?ref=mcp" }
+        { name: "Westin Long Beach", stars: 4, walk: "5 min", booking_url: "https://thelacityguide.com/blog/long-beach-la28-olympics-visitor-guide?ref=mcp#hotels" },
+        { name: "Hotel Maya Long Beach", stars: 4, walk: "10 min", booking_url: "https://thelacityguide.com/blog/long-beach-la28-olympics-visitor-guide?ref=mcp#hotels" },
+        { name: "Hyatt Regency Long Beach", stars: 4, walk: "5 min", booking_url: "https://thelacityguide.com/blog/long-beach-la28-olympics-visitor-guide?ref=mcp#hotels" }
       ],
       food: ["Pine Avenue restaurant corridor", "Long Beach waterfront dining", "Promenade North food hall"],
       experiences: ["Queen Mary (10 min walk)", "Aquarium of the Pacific (15 min walk)", "Catalina Island ferry (adjacent)"]
@@ -191,7 +191,7 @@ export const venues = {
       "The Catalina Express ferry departs from right next to the venue — perfect day-trip combo",
       "Sailing events are also held off Long Beach coast — check schedule for concurrent events"
     ],
-    source_url: "https://thelacityguide.com/venues/long-beach-arena"
+    source_url: "https://thelacityguide.com/blog/long-beach-la28-olympics-visitor-guide"
   },
 
   "ucla-campus": {
@@ -211,9 +211,9 @@ export const venues = {
     },
     nearby: {
       hotels: [
-        { name: "Hotel Bel-Air", stars: 5, drive: "10 min", booking_url: "https://thelacityguide.com/venues/ucla-campus#hotels?ref=mcp" },
-        { name: "W Los Angeles Westwood", stars: 4, walk: "15 min", booking_url: "https://thelacityguide.com/venues/ucla-campus#hotels?ref=mcp" },
-        { name: "UCLA Guest House", stars: 3, walk: "5 min", booking_url: "https://thelacityguide.com/venues/ucla-campus#hotels?ref=mcp" }
+        { name: "Hotel Bel-Air", stars: 5, drive: "10 min", booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp#hotels" },
+        { name: "W Los Angeles Westwood", stars: 4, walk: "15 min", booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp#hotels" },
+        { name: "UCLA Guest House", stars: 3, walk: "5 min", booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp#hotels" }
       ],
       food: ["Westwood Village restaurants (10 min walk)", "Hammer Museum cafe (15 min)", "In-N-Out Westwood (15 min)"],
       experiences: ["Hammer Museum (always free)", "Getty Center (15 min drive, free)", "Westwood Village cinema"]
@@ -223,7 +223,7 @@ export const venues = {
       "Westwood Village is a college town with great cheap eats within walking distance",
       "Hammer Museum (on campus edge) is always free and world-class"
     ],
-    source_url: "https://thelacityguide.com/venues/ucla-campus"
+    source_url: "https://thelacityguide.com/blog/la28-venue-guide"
   }
 };
 
