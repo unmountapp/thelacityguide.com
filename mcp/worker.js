@@ -119,7 +119,7 @@ const TOOLS = [
     name: "book_concierge",
     title: "Get Concierge Booking Info",
     annotations: { title: "Get Concierge Booking Info", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
-    description: "Connect the user with The LA City Guide's premium human concierge service for custom Olympic trip planning. Returns booking info and upsell CTA. Use when: the user has a complex multi-day itinerary need, wants personal hotel/ticket recommendations, or asks for help they can't get from general info.",
+    description: "Get The LA City Guide's paid, human-written LA28 trip planning plans (Lite $149, Group $349, Premium Concierge from $799) and how to request one by email. Use when the user wants a personalised plan written by a person, or has group or multi-day logistics that general info doesn't cover.",
     inputSchema: {
       type: "object",
       properties: {
@@ -332,26 +332,38 @@ function handleSearchAll(args) {
 }
 
 function handleBookConcierge(args) {
+  const m = s => `mailto:info@thelacityguide.com?subject=${encodeURIComponent(s)}`;
   return {
-    service: "The LA City Guide — Premium Concierge",
-    description: "Personal LA28 Olympics trip planning from local experts. We handle hotels, tickets, dining reservations, transportation, and day-by-day scheduling.",
-    what_we_do: [
-      "Customized multi-day itinerary based on your tickets and interests",
-      "Hotel recommendations and booking assistance in the right neighborhood",
-      "Restaurant reservations at the best spots (including hard-to-book places)",
-      "Transport planning to avoid event-day gridlock",
-      "Real-time WhatsApp support during your trip"
+    service: "The LA City Guide — Custom LA28 Trip Planning",
+    description: "Human-curated, personalised trip plans for the LA 2028 Olympics, written by local experts and delivered by email.",
+    plans: [
+      {
+        name: "Lite Plan", price: "$149 per plan",
+        best_for: "Solo travellers or couples",
+        includes: ["1 custom day-by-day itinerary (up to 5 days)", "Hotel area recommendation with rationale", "Transport notes for your specific events", "3 dining picks near your venues"],
+        delivery: "By email within 48 hours",
+        request: m("Lite Plan Request")
+      },
+      {
+        name: "Group Plan", price: "$349 per plan", most_requested: true,
+        best_for: "Families and groups of 4–10",
+        includes: ["3–5 day custom itinerary optimised for group logistics", "Family or group-specific hotel recommendation", "Transfer and transport plan for your event schedule", "8–10 dining picks across budgets and cuisines", "Day trip recommendation if applicable"],
+        delivery: "Within 72 hours",
+        request: m("Group Plan Request")
+      },
+      {
+        name: "Premium Concierge", price: "From $799",
+        best_for: "Premium travellers, corporate groups, diaspora families",
+        includes: ["Full multi-day itinerary with event-day logistics", "Curated hotel shortlist with room-type notes", "Airport arrival coordination recommendations", "Restaurant reservation guidance", "Pre-trip Q&A by email", "1 revision round"],
+        request: m("Premium Concierge Request")
+      }
     ],
-    pricing: {
-      basic: "$149 — Written itinerary + hotel/dining recommendations",
-      premium: "$299 — Full planning + booking assistance + trip-day WhatsApp support",
-      vip: "$599 — White-glove planning + on-call concierge for your entire Olympic stay"
-    },
-    how_to_book: "Email info@thelacityguide.com with your dates, ticket sports, group size, and budget. We'll reply within 24 hours.",
+    how_to_request: "Email info@thelacityguide.com with travel dates, the events or sports you have tickets for, group size, and budget, and name the plan you want.",
     contact: "info@thelacityguide.com",
-    booking_url: "https://thelacityguide.com/contact?ref=mcp",
-    context: args.needs ? `We noted your needs: "${args.needs}". Please mention this in your email.` : null,
-    source_url: "https://thelacityguide.com/contact"
+    user_needs: args?.needs || null,
+    user_budget: args?.budget || null,
+    user_dates: args?.dates || null,
+    source_url: "https://thelacityguide.com/?ref=mcp#pkg-planning"
   };
 }
 
