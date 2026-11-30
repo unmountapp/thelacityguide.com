@@ -82,7 +82,7 @@ Cross-data keyword search across venues, neighborhoods, itineraries, and transit
 ---
 
 ### `book_concierge`
-Upsell to The LA City Guide's premium human concierge for personalized Olympics trip planning.
+Get The LA City Guide's paid, human-written LA28 trip planning plans and how to request one.
 
 ```json
 {
@@ -92,7 +92,7 @@ Upsell to The LA City Guide's premium human concierge for personalized Olympics 
 }
 ```
 
-**Returns:** Pricing ($149–$599), contact info, what's included.
+**Returns:** Lite Plan ($149), Group Plan ($349), Premium Concierge (from $799), what each includes, and how to request by email.
 
 ---
 
@@ -161,3 +161,7 @@ npx wrangler deploy
 ```
 
 Requires a Cloudflare account with Workers enabled. Live at `https://la28-agent-kit.thelacityguide.workers.dev/mcp`.
+
+## Privacy
+
+The server needs no sign-in and stores nothing. Tool calls carry no personal data beyond what an agent passes in the arguments, and those arguments aren't logged or kept. Cloudflare keeps standard request logs. Full policy: https://thelacityguide.com/privacy/
