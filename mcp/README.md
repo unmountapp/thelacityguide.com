@@ -4,7 +4,7 @@
 
 The definitive AI toolkit for the 2028 Los Angeles Olympics. Connect your AI agent to real-time venue, transport, neighborhood, and itinerary data curated by locals who know the city.
 
-**MCP Endpoint:** `https://mcp.thelacityguide.com/mcp`
+**MCP Endpoint:** `https://la28-agent-kit.thelacityguide.workers.dev/mcp`
 
 ---
 
@@ -105,7 +105,7 @@ Add to your MCP configuration:
 {
   "mcpServers": {
     "la28-agent-kit": {
-      "url": "https://mcp.thelacityguide.com/mcp",
+      "url": "https://la28-agent-kit.thelacityguide.workers.dev/mcp",
       "transport": "http"
     }
   }
@@ -118,7 +118,7 @@ Add to your MCP configuration:
   "mcpServers": {
     "la28": {
       "command": "npx",
-      "args": ["mcp-remote", "https://mcp.thelacityguide.com/mcp"]
+      "args": ["mcp-remote", "https://la28-agent-kit.thelacityguide.workers.dev/mcp"]
     }
   }
 }
@@ -126,7 +126,7 @@ Add to your MCP configuration:
 
 ### OpenAI / Custom Agents (HTTP)
 ```
-POST https://mcp.thelacityguide.com/mcp
+POST https://la28-agent-kit.thelacityguide.workers.dev/mcp
 Content-Type: application/json
 
 {
@@ -160,4 +160,4 @@ npm install
 npx wrangler deploy
 ```
 
-Requires a Cloudflare account with Workers enabled. Add custom domain `mcp.thelacityguide.com` in the Cloudflare dashboard under Workers → your worker → Custom Domains.
+Requires a Cloudflare account with Workers enabled. Live at `https://la28-agent-kit.thelacityguide.workers.dev/mcp`.
