@@ -29,7 +29,7 @@ export const neighborhoods = {
   "santa-monica": {
     id: "santa-monica",
     name: "Santa Monica",
-    aka: ["Santa Monica", "SM", "The Westside"],
+    aka: ["Santa Monica", "Venice", "Venice Beach", "SM", "The Westside"],
     vibe: "Beach city with great food, walkable promenade, and relaxed energy. Very tourist-friendly.",
     best_for: ["Beach access", "Solo travelers", "Families", "Westside venue events (UCLA)"],
     avoid_if: ["You have tickets mainly at Inglewood/South Bay venues (long transit)", "You're on a tight budget (priciest accommodation zone)"],
@@ -185,11 +185,13 @@ export const neighborhoods = {
 };
 
 export function getNeighborhood(id) {
+  if (!id) return null;
   if (neighborhoods[id]) return neighborhoods[id];
-  const lower = id.toLowerCase();
-  for (const [key, n] of Object.entries(neighborhoods)) {
-    if (n.name.toLowerCase().includes(lower) || lower.includes(n.name.toLowerCase())) return n;
-    if (n.aka && n.aka.some(a => a.toLowerCase().includes(lower))) return n;
+  const norm = x => x.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const q = norm(id);
+  for (const n of Object.values(neighborhoods)) {
+    const names = [n.id, n.name, ...(n.aka || [])].map(norm);
+    if (names.some(x => x === q || x.includes(q) || q.includes(x))) return n;
   }
   return null;
 }

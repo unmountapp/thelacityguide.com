@@ -21,6 +21,8 @@ import { metroLines, laxRoutes, venueTransitGuide, rideshareGuide, getTransitFro
 const TOOLS = [
   {
     name: "get_venue",
+    title: "Get Olympic Venue",
+    annotations: { title: "Get Olympic Venue", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     description: "Get detailed information about an LA28 Olympic venue including sports hosted, address, Metro/transit directions, nearby hotels with booking links, food options, and insider tips. Use for any question about where an Olympic event is held or how to get there.",
     inputSchema: {
       type: "object",
@@ -35,6 +37,8 @@ const TOOLS = [
   },
   {
     name: "get_neighborhood",
+    title: "Get LA Neighborhood Guide",
+    annotations: { title: "Get LA Neighborhood Guide", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     description: "Get a neighborhood guide for LA28 Olympic visitors: vibe, best accommodation by budget, food highlights, nightlife, and Olympics tips. Use when someone asks where to stay, what neighborhood fits their style, or what to do in an area.",
     inputSchema: {
       type: "object",
@@ -49,6 +53,8 @@ const TOOLS = [
   },
   {
     name: "get_itinerary",
+    title: "Get LA Itinerary",
+    annotations: { title: "Get LA Itinerary", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     description: "Get a pre-built day-by-day itinerary for LA Olympic visitors. Returns a full plan with activities, food, and venue recommendations. Use when someone asks how to spend their days, what to do in LA, or wants a schedule.",
     inputSchema: {
       type: "object",
@@ -71,6 +77,8 @@ const TOOLS = [
   },
   {
     name: "get_transport",
+    title: "Get LA Transport Info",
+    annotations: { title: "Get LA Transport Info", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     description: "Get transit directions, Metro line info, LAX arrival tips, and rideshare guidance for getting around LA during the 2028 Olympics. Use for any question about how to travel between venues, from LAX, or around the city.",
     inputSchema: {
       type: "object",
@@ -93,6 +101,8 @@ const TOOLS = [
   },
   {
     name: "search_all",
+    title: "Search LA City Guide",
+    annotations: { title: "Search LA City Guide", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     description: "Search across all LA City Guide data — venues, neighborhoods, itineraries, transport — for a keyword or question. Use as a catch-all when other tools don't fit or the query spans multiple data types.",
     inputSchema: {
       type: "object",
@@ -107,6 +117,8 @@ const TOOLS = [
   },
   {
     name: "book_concierge",
+    title: "Get Concierge Booking Info",
+    annotations: { title: "Get Concierge Booking Info", readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },
     description: "Connect the user with The LA City Guide's premium human concierge service for custom Olympic trip planning. Returns booking info and upsell CTA. Use when: the user has a complex multi-day itinerary need, wants personal hotel/ticket recommendations, or asks for help they can't get from general info.",
     inputSchema: {
       type: "object",
@@ -343,6 +355,8 @@ function handleBookConcierge(args) {
   };
 }
 
+const SUPPORTED_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
+
 // ── MCP Protocol Handler ──────────────────────────────────────────────────────
 
 function handleMCPRequest(body) {
@@ -358,10 +372,11 @@ function handleMCPRequest(body) {
       return {
         jsonrpc: '2.0', id,
         result: {
-          protocolVersion: '2024-11-05',
+          protocolVersion: SUPPORTED_VERSIONS.includes(params?.protocolVersion) ? params.protocolVersion : SUPPORTED_VERSIONS[0],
           capabilities: { tools: {} },
           serverInfo: {
             name: 'la28-agent-kit',
+            title: 'LA28 Agent Kit',
             version: '1.0.0',
             description: 'The LA City Guide — LA28 Olympic venue, neighborhood, transport, and itinerary data for AI agents'
           }
@@ -426,7 +441,7 @@ export default {
     const corsHeaders = {
       'Access-Control-Allow-Origin': '*',
       'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-      'Access-Control-Allow-Headers': 'Content-Type, Authorization, Accept',
+      'Access-Control-Allow-Headers': 'Content-Type, Authorization, Accept, Mcp-Session-Id, Mcp-Protocol-Version',
       'Access-Control-Max-Age': '86400'
     };
 
@@ -475,6 +490,7 @@ export default {
       // Handle batch requests (array of requests)
       if (Array.isArray(body)) {
         const responses = body.map(req => handleMCPRequest(req)).filter(Boolean);
+        if (responses.length === 0) return new Response(null, { status: 202, headers: corsHeaders });
         return new Response(JSON.stringify(responses), {
           headers: { ...corsHeaders, 'Content-Type': 'application/json' }
         });
@@ -482,7 +498,7 @@ export default {
 
       const response = handleMCPRequest(body);
       if (!response) {
-        return new Response('', { status: 204, headers: corsHeaders });
+        return new Response(null, { status: 202, headers: corsHeaders });
       }
 
       return new Response(JSON.stringify(response), {
