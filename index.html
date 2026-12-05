@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The LA City Guide — Independent Los Angeles Olympics 2028 Travel Guide</title>
-<meta name="description" content="Independent visitor guide to Los Angeles for the 2028 Olympics. Neighborhoods, venues, transport, dining, and itinerary planning — written by locals, updated regularly.">
-<meta name="keywords" content="LA 2028 Olympics, Los Angeles Olympics 2028, LA travel guide, LA neighborhoods, Olympic venues LA, getting around LA 2028">
+<title>The LA City Guide — Independent Los Angeles Visitor Guide: Neighborhoods, Food, Hotels &amp; Getting Around</title>
+<meta name="description" content="Independent visitor guide to Los Angeles, written by locals: where to stay, where to eat, how to get around, game-day guides for SoFi Stadium and LA's big venues, and an LA28 Olympics hub.">
+<meta name="keywords" content="Los Angeles travel guide, LA visitor guide, where to stay in LA, where to eat in LA, getting around LA, Super Bowl LXI, LA28 Olympics">
 <meta name="author" content="The LA City Guide">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://thelacityguide.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thelacityguide.com/">
-<meta property="og:title" content="The LA City Guide — Independent Los Angeles Olympics 2028 Travel Guide">
-<meta property="og:description" content="Independent visitor guide to Los Angeles for the 2028 Olympics. Written by locals. Not affiliated with LA28 or the IOC.">
+<meta property="og:title" content="The LA City Guide — Independent Los Angeles Visitor Guide">
+<meta property="og:description" content="Where to stay, eat and get around in Los Angeles, plus game-day guides and an LA28 Olympics hub. Written by locals. Not affiliated with LA28 or the IOC.">
 <meta property="og:image" content="https://thelacityguide.com/og-image.jpg">
 <meta property="og:site_name" content="The LA City Guide">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The LA City Guide | LA Olympics 2028">
-<meta name="twitter:description" content="Independent visitor guide to Los Angeles for the 2028 Olympic Games. Built by locals.">
+<meta name="twitter:title" content="The LA City Guide | Independent LA Visitor Guide">
+<meta name="twitter:description" content="Where to stay, eat and get around in LA, plus big-event guides and an LA28 hub. Built by locals.">
 <meta name="twitter:image" content="https://thelacityguide.com/og-image.jpg">
 <meta name="twitter:site" content="@thelacityguide">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
@@ -28,7 +28,7 @@
   "@type": "WebSite",
   "url": "https://thelacityguide.com/",
   "name": "The LA City Guide",
-  "description": "Independent travel guide to Los Angeles for the 2028 Olympic Games",
+  "description": "Independent visitor guide to Los Angeles: neighborhoods, food, hotels, getting around, big events and the 2028 Olympic Games",
   "potentialAction": {"@type":"SearchAction","target":"https://thelacityguide.com/?s={search_term_string}","query-input":"required name=search_term_string"}
 }
 </script>
@@ -60,6 +60,7 @@
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
+  html, body { overflow-x: clip; }
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--navy); color: var(--text-body); line-height: 1.6; }
 
   /* TOP ALERT BAR */
@@ -308,6 +309,13 @@
   .nl-form-inline { display: flex; gap: 8px; max-width: 480px; margin: 0 auto; }
   .nl-form-inline input { flex: 1; background: var(--navy); border: 1px solid var(--card-border); color: var(--white); padding: 10px 14px; border-radius: 8px; font-size: 14px; }
   .nl-form-inline button { background: var(--gold); color: var(--navy); border: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; cursor: pointer; font-size: 14px; white-space: nowrap; }
+  @media (max-width: 600px) {
+    .day-tabs { overflow-x: auto; flex-wrap: nowrap; }
+    .builder-actions { flex-wrap: wrap; }
+    .nl-form, .nl-form-inline { flex-wrap: wrap; }
+    .nl-form input, .nl-form-inline input { min-width: 0; flex: 1 1 100%; }
+    .nl-form button, .nl-form-inline button { flex: 1 1 100%; }
+  }
 </style>
 <script>window.GROWTH={site:"lacityguide",ga4:"",metaPixel:"",hub:""};</script>
 <script src="/growth.js"></script>
@@ -318,7 +326,7 @@
 <body>
 <!-- ALERT BAR -->
 <div class="alert-bar">
-  Venue assignments and ticket sales for LA28 may change. For official ticketing and schedules, visit <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a>.
+  🏈 Heading to Super Bowl LXI at SoFi Stadium (Feb 14, 2027)? <a href="/events/super-bowl-lxi.html">Read our game-week guide</a> &bull; Looking for Olympic tickets? Only buy through <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a>.
 </div>
 
 <!-- NAV -->
@@ -327,13 +335,13 @@
     <a href="/" class="nav-logo"><img src="/logo-mark.svg" alt="" width="28" height="28" style="width:1.6em;height:1.6em;vertical-align:middle;margin-right:.45em;border-radius:22%;display:inline-block">The <span>LA</span> City Guide</a>
     <div class="nav-links">
       <a href="/neighborhoods/">Neighborhoods</a>
-      <a href="/venues/">Olympic Venues</a>
-      <a href="#itinerary" onclick="smoothNav('itinerary')">Itinerary Builder</a>
-      <a href="#dining" onclick="smoothNav('dining')">Dining</a>
+      <a href="#dining" onclick="smoothNav('dining')">Food</a>
+      <a href="#stay" onclick="smoothNav('stay')">Where to Stay</a>
       <a href="/transport/">Getting Around</a>
+      <a href="#events" onclick="smoothNav('events')">Events</a>
+      <a href="#la28" onclick="smoothNav('la28')">LA28 Hub</a>
       <a href="#daytrips" onclick="smoothNav('daytrips')">Day Trips</a>
-      <a href="/international/">International</a>
-<a href="/blog/">Blog</a>
+      <a href="/blog/">Blog</a>
       <a href="/advertise/" class="btn-advertise">Advertise</a>
     </div>
   </div>
@@ -341,16 +349,16 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-badge">Independent Visitor Guide &bull; Not affiliated with LA28 or the IOC</div>
-  <h1>The Practical Guide to Visiting<br><span>Los Angeles 2028</span></h1>
-  <p class="hero-sub">Written by Angelenos. Just the information you need to plan a trip to one of the most complex cities in the world during the biggest sporting event it has ever hosted.</p>
+  <div class="hero-badge">Independent Visitor Guide &bull; Written by Angelenos</div>
+  <h1>The Practical Guide to Visiting<br><span>Los Angeles</span></h1>
+  <p class="hero-sub">Where to stay, where to eat, and how to get around one of the most spread-out cities in the world. Plus game-day guides for LA's big venues and a full hub for the 2028 Olympic and Paralympic Games.</p>
   <div class="hero-ctas">
-    <a href="#itinerary" class="btn-primary">🗺️ Build My LA Itinerary</a>
-    <a href="/neighborhoods/" class="btn-secondary">Explore Neighborhoods →</a>
+    <a href="/neighborhoods/" class="btn-primary">🏘️ Find Your Neighborhood</a>
+    <a href="#la28" onclick="smoothNav('la28')" class="btn-secondary">LA28 Olympics Hub →</a>
   </div>
   <div class="stats-bar">
     <div class="stat"><div class="stat-num">35+</div><div class="stat-label">Neighborhoods Covered</div></div>
-    <div class="stat"><div class="stat-num">9</div><div class="stat-label">Venue Guides</div></div>
+    <div class="stat"><div class="stat-num">35+</div><div class="stat-label">Free Guides</div></div>
     <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Restaurant Picks</div></div>
     <div class="stat"><div class="stat-num">Free</div><div class="stat-label">Trip Planner</div></div>
   </div>
@@ -359,17 +367,56 @@
 <!-- SITE INTRO -->
 <div class="site-intro">
   <div class="site-intro-inner">
-    <p><strong>LA is not like other Olympic cities.</strong> It has a proper Downtown — and it spans another 500 square miles of distinct neighborhoods beyond it. The traffic is genuinely challenging. The food, culture, and variety are genuinely exceptional.</p>
-    <p>This guide exists to help you navigate the real city — not a brochure version of it. We cover where to stay based on which venues you are attending, how to get between them without spending half your day in traffic, where to eat without getting taken for a tourist, and what to actually do between events.</p>
-    <p>We update this guide regularly as LA28 confirms new information. Everything time-sensitive has a date label. When we do not know something, we say so.</p>
+    <p><strong>LA is not one city, it is dozens of neighborhoods spread across 500 square miles.</strong> Pick the wrong base and you spend your trip in traffic. Pick the right one and LA is one of the best places in the world to visit.</p>
+    <p>This guide helps you navigate the real city, not a brochure version of it: where to stay for what you want to do, how to get around without a car if you prefer, where to eat like a local, and how to handle game days and concert nights at LA's big venues.</p>
+    <p>We update it regularly. Everything time-sensitive has a date label. When we do not know something, we say so. We are independent and not affiliated with LA28, the IOC or any team or league.</p>
   </div>
 </div>
+<!-- EVENTS -->
+<section id="events" style="background: var(--navy-mid);">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>📅 Big Events Coming to LA</h2>
+      <p>LA hosts a huge event almost every month. These are the ones visitors are planning trips around right now.</p>
+      <p class="section-meta">Last updated: December 2026</p>
+    </div>
+    <div class="grid-3">
+      <a class="card" href="/events/super-bowl-lxi.html" style="text-decoration:none">
+        <div class="card-img">🏈</div>
+        <div class="card-body">
+          <div class="venue-sport">Feb 8–14, 2027 · SoFi Stadium</div>
+          <h3>Super Bowl LXI</h3>
+          <p>Game day is Sunday, Feb 14, with a week of fan events across LA before it. Our guide covers the official events, getting to Inglewood, and where to stay and eat.</p>
+          <div class="tags"><span class="tag">Inglewood</span><span class="tag">Downtown</span><span class="tag">Santa Monica</span></div>
+        </div>
+      </a>
+      <a class="card" href="/venues/sofi-stadium.html" style="text-decoration:none">
+        <div class="card-img">🎟️</div>
+        <div class="card-body">
+          <div class="venue-sport">All year · Game days &amp; concerts</div>
+          <h3>Going to SoFi, Crypto.com Arena or the Rose Bowl?</h3>
+          <p>Venue guides with transit, parking, and where to eat and stay nearby, for Rams and Chargers games, Lakers nights, concerts and college football.</p>
+          <div class="tags"><span class="tag">SoFi</span><span class="tag">Crypto.com Arena</span><span class="tag">Rose Bowl</span></div>
+        </div>
+      </a>
+      <a class="card" href="#la28" onclick="smoothNav('la28');return false;" style="text-decoration:none">
+        <div class="card-img">🏅</div>
+        <div class="card-body">
+          <div class="venue-sport">Jul 14–30 &amp; Aug 15–27, 2028</div>
+          <h3>LA28 Olympic &amp; Paralympic Games</h3>
+          <p>Tickets are already selling in phases. See our LA28 hub for venues, ticket timing, and where to stay by venue zone.</p>
+          <div class="tags"><span class="tag">Citywide</span></div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
 <!-- NEIGHBORHOODS -->
 <section id="neighborhoods">
   <div class="section-inner">
     <div class="section-header">
-      <h2>🏘️ LA Neighborhoods: Where to Base Yourself During the Games</h2>
-      <p>Where you stay in LA shapes your entire trip. Different neighborhoods mean different commutes to venues, different price ranges, and completely different experiences of the city. Here is the honest breakdown — so you can pick the right base for your schedule.</p>
+      <h2>🏘️ LA Neighborhoods: Where to Base Yourself</h2>
+      <p>Where you stay in LA shapes your entire trip. Different neighborhoods mean different commutes, different price ranges, and completely different experiences of the city. Here is the honest breakdown — so you can pick the right base for your schedule.</p>
       <p class="section-meta">Last updated: June 2026 &bull; Have an update? <a href="mailto:info@thelacityguide.com">Email us</a></p>
     </div>
     <div class="filter-bar">
@@ -492,124 +539,388 @@
     </div>
   </div>
 </section>
-<!-- VENUES -->
-<section id="venues" style="background: var(--navy-mid);">
+<!-- WHERE TO STAY -->
+<section id="stay" style="background: var(--navy-mid);">
   <div class="section-inner">
     <div class="section-header">
-      <h2>🏟️ LA28 Olympic Venues: Locations, Transport, and What to Know</h2>
-      <p>These are the venues currently confirmed for the 2028 Summer Olympics, based on publicly available LA28 announcements. Venue assignments, capacities, and schedules may still change between now and July 2028.</p>
-      <p class="section-meta">Last updated: June 2026 &bull; Source: <a href="https://la28.org" target="_blank" rel="noopener">la28.org official announcements</a></p>
+      <h2>🏨 Where to Stay in LA: Hotels We Recommend by Area</h2>
+      <p>Choose the area first, then the hotel. These are the stays our neighborhood guides recommend, from historic downtown landmarks to beachfront luxury.</p>
+      <p class="section-meta">Last updated: December 2026 &bull; Prices change daily, so always compare rates directly. Featured hotels are always clearly labeled.</p>
     </div>
-    <div class="disclaimer">
-      ⚠️ <strong>Important:</strong> Venue and event information is based on LA28 announcements current as of June 2026. Official event schedules and ticketing will be released by LA28. Do not rely on this page for ticketing decisions. Always verify at <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a>.
-    </div>
-    <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterVenues('all')">All Venues</button>
-      <button class="filter-btn" onclick="filterVenues('westside')">Westside</button>
-      <button class="filter-btn" onclick="filterVenues('downtown')">Downtown</button>
-      <button class="filter-btn" onclick="filterVenues('inglewood')">Inglewood</button>
-      <button class="filter-btn" onclick="filterVenues('pasadena')">Pasadena</button>
-    </div>
-    <div class="grid-3" id="venues-grid">
-      <div class="card" data-zone="inglewood">
-        <div class="card-img">🏈</div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-img">🏙️</div>
         <div class="card-body">
-          <div class="venue-sport">Athletics / Opening &amp; Closing Ceremonies</div>
-          <h3>SoFi Stadium</h3>
-          <p>Inglewood's 70,000-seat stadium hosts the Opening and Closing Ceremonies plus athletics. Built in 2020, it is the largest NFL stadium in the US.</p>
-          <div class="tags"><span class="tag">Inglewood</span><span class="tag-blue tag">Capacity: ~70,000</span></div>
-          <div class="transport-line">🚇 <span>K Line to Inglewood Transit Center, then shuttle to venue</span></div>
-          <div class="transport-line">🅿️ <span>Limited parking during Games — Metro strongly recommended</span></div>
+          <h3><a href="/neighborhoods/downtown-la.html" style="color:inherit">Downtown LA</a></h3>
+          <p>Best for Metro connections, Crypto.com Arena nights and first-timers who want to be central.</p>
+          <div class="tags"><span class="tag">The Biltmore</span><span class="tag">Hotel Figueroa</span><span class="tag">JW Marriott L.A. LIVE</span><span class="tag">The Ritz-Carlton</span><span class="tag">AC Hotel</span><span class="tag">Freehand</span></div>
         </div>
       </div>
-      <div class="card" data-zone="downtown">
-        <div class="card-img">🏀</div>
+      <div class="card">
+        <div class="card-img">🏖️</div>
         <div class="card-body">
-          <div class="venue-sport">Basketball — Finals</div>
-          <h3>Crypto.com Arena</h3>
-          <p>Home of the Lakers and Clippers, hosting Olympic basketball finals in the heart of downtown LA. Opened in 1999, one of the most-used arenas in the US.</p>
-          <div class="tags"><span class="tag">Downtown</span><span class="tag-blue tag">Capacity: ~20,000</span></div>
-          <div class="transport-line">🚇 <span>Metro B/D Lines to 7th/Metro Center — 2-min walk</span></div>
+          <h3><a href="/neighborhoods/venice-santa-monica.html" style="color:inherit">Venice &amp; Santa Monica</a></h3>
+          <p>Beach mornings and sunsets. Pricier, and farther from the east side of the city.</p>
+          <div class="tags"><span class="tag">Shutters on the Beach</span><span class="tag">Casa del Mar</span><span class="tag">Hotel Erwin</span></div>
         </div>
       </div>
-      <div class="card" data-zone="downtown">
-        <div class="card-img">🏊</div>
+      <div class="card">
+        <div class="card-img">🌹</div>
         <div class="card-body">
-          <div class="venue-sport">Swimming / Diving</div>
-          <h3>Uytengsu Aquatics Center (USC)</h3>
-          <p>The University of Southern California's aquatics facility, undergoing upgrades ahead of the Games. Located in Exposition Park, adjacent to the LA Memorial Coliseum.</p>
-          <div class="tags"><span class="tag">Exposition Park</span><span class="tag-blue tag">USC Campus</span></div>
-          <div class="transport-line">🚇 <span>Metro E (Expo) Line to Exposition Park station</span></div>
+          <h3><a href="/neighborhoods/pasadena.html" style="color:inherit">Pasadena</a></h3>
+          <p>Walkable Old Town, calmer streets, and the base for Rose Bowl game days.</p>
+          <div class="tags"><span class="tag">The Langham Huntington</span><span class="tag">Hotel Dena</span><span class="tag">The Westin Pasadena</span></div>
         </div>
       </div>
-      <div class="card" data-zone="westside">
-        <div class="card-img">🤸</div>
+      <div class="card">
+        <div class="card-img">⚓</div>
         <div class="card-body">
-          <div class="venue-sport">Gymnastics / Artistic</div>
-          <h3>Pauley Pavilion (UCLA)</h3>
-          <p>UCLA's arena, home to 11 NCAA gymnastics championships. Located on the Westwood campus. Serves as the gymnastics venue for both artistic and rhythmic events.</p>
-          <div class="tags"><span class="tag">Westwood</span><span class="tag-blue tag">UCLA Campus</span></div>
-          <div class="transport-line">🚌 <span>Rapid Bus 2 from Wilshire/Western Metro station (~30 min)</span></div>
+          <h3><a href="/neighborhoods/long-beach.html" style="color:inherit">Long Beach</a></h3>
+          <p>Waterfront hotels, usually better value than the Westside, with the Metro A Line to downtown LA.</p>
+          <div class="tags"><span class="tag">Hyatt Regency</span><span class="tag">The Westin</span><span class="tag">Hotel Maya</span><span class="tag">Courtyard Downtown</span></div>
         </div>
       </div>
-      <div class="card" data-zone="pasadena">
-        <div class="card-img">⚽</div>
+      <div class="card">
+        <div class="card-img">🍲</div>
         <div class="card-body">
-          <div class="venue-sport">Football / Soccer</div>
-          <h3>Rose Bowl Stadium</h3>
-          <p>Pasadena's 92,000-seat iconic venue in the foothills of the San Gabriel Mountains. Hosted the 1994 FIFA World Cup Final and 1984 Olympic soccer. A genuinely spectacular setting.</p>
-          <div class="tags"><span class="tag">Pasadena</span><span class="tag-blue tag">Capacity: ~92,000</span></div>
-          <div class="transport-line">🚌 <span>Shuttle service from Pasadena Metro L Line stations</span></div>
+          <h3><a href="/neighborhoods/koreatown.html" style="color:inherit">Koreatown</a></h3>
+          <p>Central, lively, and the best late-night food in the city, on the Metro D Line.</p>
+          <div class="tags"><span class="tag">The LINE</span><span class="tag">Hotel Normandie</span></div>
         </div>
       </div>
-      <div class="card" data-zone="downtown">
-        <div class="card-img">🏐</div>
+      <div class="card">
+        <div class="card-img">✈️</div>
         <div class="card-body">
-          <div class="venue-sport">Beach Volleyball</div>
-          <h3>Long Beach Arena / Beach Venue</h3>
-          <p>Beach volleyball will be hosted in the Long Beach area. Specific venue details remain subject to LA28 confirmation. Check la28.org for the latest information.</p>
-          <div class="tags"><span class="tag">Long Beach</span><span class="tag tag" style="background:rgba(231,76,60,0.15);color:#f1948a;">Confirm at la28.org</span></div>
-          <div class="transport-line">🚇 <span>Metro A (Blue) Line to Downtown Long Beach</span></div>
-        </div>
-      </div>
-      <div class="card" data-zone="westside">
-        <div class="card-img">🎾</div>
-        <div class="card-body">
-          <div class="venue-sport">Tennis</div>
-          <h3>LA Tennis Center (UCLA)</h3>
-          <p>UCLA's tennis facility with multiple courts. Located on the Westwood campus. Used for both Olympic and Paralympic tennis events.</p>
-          <div class="tags"><span class="tag">Westwood</span><span class="tag-blue tag">UCLA Campus</span></div>
-          <div class="transport-line">🚌 <span>Rapid Bus 2 via Wilshire Blvd to Westwood</span></div>
-        </div>
-      </div>
-      <div class="card" data-zone="inglewood">
-        <div class="card-img">🚴</div>
-        <div class="card-body">
-          <div class="venue-sport">Cycling — Track</div>
-          <h3>Dignity Health Sports Park Velodrome</h3>
-          <p>The track cycling velodrome at Dignity Health Sports Park in Carson (formerly StubHub Center area). UCI-standard velodrome rebuilt for the Games. Home ground for the LA Galaxy.</p>
-          <div class="tags"><span class="tag">Carson</span><span class="tag-blue tag">UCI Standard</span></div>
-          <div class="transport-line">🚌 <span>Metro Silver Line from downtown LA to nearby stops</span></div>
-        </div>
-      </div>
-      <div class="card" data-zone="downtown">
-        <div class="card-img">🤼</div>
-        <div class="card-body">
-          <div class="venue-sport">Wrestling / Judo / Combat Sports</div>
-          <h3>Los Angeles Convention Center</h3>
-          <p>The LACC — one of the largest convention centers in the US — transforms into a multi-discipline combat sports arena. Located in downtown LA, steps from Crypto.com Arena.</p>
-          <div class="tags"><span class="tag">Downtown</span><span class="tag-blue tag">Pico Station</span></div>
-          <div class="transport-line">🚇 <span>Metro A/E Lines to Pico Station</span></div>
+          <h3><a href="/blog/where-to-stay-near-sofi-stadium.html" style="color:inherit">Inglewood &amp; LAX</a></h3>
+          <p>For SoFi Stadium and Intuit Dome events. Limited hotels right by the stadium, many near LAX.</p>
+          <div class="tags"><span class="tag">Near SoFi Stadium</span><span class="tag">LAX hotels</span></div>
         </div>
       </div>
     </div>
   </div>
 </section>
-<!-- ITINERARY BUILDER -->
-<section id="itinerary">
+<!-- DINING -->
+<section id="dining">
   <div class="section-inner">
     <div class="section-header">
-      <h2>🗺️ Build Your LA Olympics Trip Day by Day</h2>
+      <h2>🍽️ Where to Eat in LA: A Practical Guide for Visitors</h2>
+      <p>LA's restaurant scene is genuinely one of the best in the world — not because of Michelin coverage, but because of the range and the immigrant communities who built it. These are places we'd send our own families to.</p>
+      <p class="section-meta">Last updated: June 2026 · Restaurants change fast. Always check hours and reservations directly. <a href="mailto:info@thelacityguide.com">Suggest a restaurant</a></p>
+    </div>
+    <div class="disclaimer">
+      We do not accept payment for placement in this guide. Restaurants marked <strong>Partner</strong> have paid for a sponsored listing. Everything else is independent editorial judgment.
+    </div>
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterRestaurants('all')">All</button>
+      <button class="filter-btn" onclick="filterRestaurants('finedining')">Fine Dining</button>
+      <button class="filter-btn" onclick="filterRestaurants('korean')">Korean BBQ</button>
+      <button class="filter-btn" onclick="filterRestaurants('mexican')">Mexican</button>
+      <button class="filter-btn" onclick="filterRestaurants('seafood')">Seafood</button>
+      <button class="filter-btn" onclick="filterRestaurants('casual')">Casual</button>
+      <button class="filter-btn" onclick="filterRestaurants('latenight')">Late Night</button>
+    </div>
+    <div class="grid-3" id="restaurants-grid">
+      <div class="restaurant-card" data-cat="finedining seafood">
+        <div class="rest-header"><span class="rest-name">Providence</span><span class="rest-price">$$$$</span></div>
+        <div class="rest-cuisine">Seafood / Fine Dining · Hollywood</div>
+        <p class="rest-desc">Two Michelin stars. Michael Cimarusti's sustainable seafood tasting menu is the most technically accomplished restaurant in LA. Reservations open months in advance — book before you book your flights.</p>
+        <div class="tags"><span class="tag">Michelin ⭐⭐</span><span class="tag">Seafood</span><span class="tag">Reserve Ahead</span></div>
+        <div class="rest-meta">🕐 Tue–Sat dinner · 📞 Reserve via OpenTable or direct</div>
+      </div>
+      <div class="restaurant-card" data-cat="mexican casual">
+        <div class="rest-header"><span class="rest-name">Guelaguetza</span><span class="rest-price">$$</span></div>
+        <div class="rest-cuisine">Oaxacan Mexican · Koreatown</div>
+        <p class="rest-desc">The best Oaxacan food outside of Oaxaca itself. Mole negro made the way families make it at home, tlayudas, and a mezcal list that is better than you'd expect on Olympic Blvd. Family-owned since 1994.</p>
+        <div class="tags"><span class="tag">Family-Owned</span><span class="tag">Authentic</span><span class="tag">Mezcal</span></div>
+        <div class="rest-meta">🕐 Wed–Mon lunch &amp; dinner · No reservation needed most nights</div>
+      </div>
+      <div class="restaurant-card" data-cat="finedining">
+        <div class="rest-header"><span class="rest-name">Nobu Malibu</span><span class="rest-price">$$$$</span></div>
+        <div class="rest-cuisine">Japanese Fusion · Malibu</div>
+        <p class="rest-desc">Celebrity hotspot perched directly over the Pacific. The black cod with miso is what it has always been — one of the great restaurant dishes in the US. Best experienced at lunch on a clear day. Worth the drive.</p>
+        <div class="tags"><span class="tag">Ocean Views</span><span class="tag">Celebrity</span><span class="tag">Reserve Ahead</span></div>
+        <div class="rest-meta">🕐 Daily lunch &amp; dinner · Reserve via OpenTable well in advance</div>
+      </div>
+      <div class="restaurant-card" data-cat="mexican casual latenight">
+        <div class="rest-header"><span class="rest-name">Leo's Tacos Truck</span><span class="rest-price">$</span></div>
+        <div class="rest-cuisine">Mexican Street Food · Multiple Locations</div>
+        <p class="rest-desc">The al pastor tacos that locals consistently cite as the best in LA. The spit-roasted pork, the pineapple, the tortilla — it is that simple and that good. Cash only. Moves nightly — follow <strong>@leostacostruckla</strong> on Instagram for current location.</p>
+        <div class="tags"><span class="tag">Street Food</span><span class="tag">Late Night</span><span class="tag">Cash Only</span></div>
+        <div class="rest-meta">🕐 Evening &amp; late night · Exact location varies by day</div>
+      </div>
+      <div class="restaurant-card" data-cat="casual finedining">
+        <div class="rest-header"><span class="rest-name">Jon &amp; Vinny's</span><span class="rest-price">$$$</span></div>
+        <div class="rest-cuisine">Italian-American · Fairfax / West Hollywood</div>
+        <p class="rest-desc">The most consistently loved Italian restaurant in LA. Excellent pasta, wood-fired pizza, and a room that captures the casual confidence of the city at its best. Also has a very good AM deli counter for lunch.</p>
+        <div class="tags"><span class="tag">Pasta</span><span class="tag">Trendy</span><span class="tag">Dinner</span></div>
+        <div class="rest-meta">🕐 Daily lunch &amp; dinner · Reservations recommended for weekends</div>
+      </div>
+      <div class="restaurant-card" data-cat="casual">
+        <div class="rest-header"><span class="rest-name">Gjusta</span><span class="rest-price">$$</span></div>
+        <div class="rest-cuisine">California Bakery / Deli · Venice</div>
+        <p class="rest-desc">The best bread in LA, excellent house-cured meats, and a menu that changes constantly. A good early morning or lunchtime stop when you're on the Westside. Expect a line on weekends — it moves quickly.</p>
+        <div class="tags"><span class="tag">Bakery</span><span class="tag">Deli</span><span class="tag">Venice</span></div>
+        <div class="rest-meta">🕐 Daily 7am–6pm · No reservations — walk-in only</div>
+      </div>
+      <div class="restaurant-card" data-cat="casual latenight">
+        <div class="rest-header"><span class="rest-name">Howlin' Ray's</span><span class="rest-price">$$</span></div>
+        <div class="rest-cuisine">Nashville Hot Chicken · Chinatown / Pasadena</div>
+        <p class="rest-desc">The hot chicken shop that genuinely changed how LA thinks about fried chicken. Lines around the block at the Chinatown location. Order the Howlin' level only if you have a real tolerance for heat. The Nashville level is plenty.</p>
+        <div class="tags"><span class="tag">Spicy</span><span class="tag">Lines Expected</span><span class="tag">Chinatown</span></div>
+        <div class="rest-meta">🕐 Tue–Sun 11am–4pm or sold out · Arrive early</div>
+      </div>
+      <div class="restaurant-card" data-cat="seafood finedining">
+        <div class="rest-header"><span class="rest-name">Water Grill</span><span class="rest-price">$$$$</span></div>
+        <div class="rest-cuisine">Seafood Fine Dining · Downtown LA</div>
+        <p class="rest-desc">Downtown LA's best seafood restaurant. The Grand Plateau — Dungeness crab, oysters, and Maine lobster — is the quintessential LA celebration meal. Reliable, classic, excellent service. Good pre-Crypto.com Arena option.</p>
+        <div class="tags"><span class="tag">Business Dining</span><span class="tag">Classic</span><span class="tag">Downtown</span></div>
+        <div class="rest-meta">🕐 Daily lunch &amp; dinner · Reserve via OpenTable</div>
+      </div>
+      <div class="restaurant-card" data-cat="korean latenight">
+        <div class="rest-header"><span class="rest-name">Hanwoori Korean BBQ</span><span class="rest-price">$$$</span></div>
+        <div class="rest-cuisine">Korean BBQ · Koreatown</div>
+        <p class="rest-desc">Table-top BBQ with prime wagyu galbi, unlimited banchan, and soju until early morning. Open until 3am. Good for groups. The Koreatown late-night experience at its most reliable.</p>
+        <div class="tags"><span class="tag">Late Night</span><span class="tag">Group Friendly</span><span class="tag">Koreatown</span></div>
+        <div class="rest-meta">🕐 Daily 11am–3am · No reservation — walk-in</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPORT -->
+<section id="transport" style="background: var(--navy-mid);">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>🚇 Getting Around LA</h2>
+      <p>LA traffic is bad enough on a normal Tuesday, and worse on game days and concert nights. Metro rail covers more of the city than most visitors expect, and rideshare fills the gaps. Plan your transport before you plan your days, and expect road closures and much heavier crowds during the 2028 Games.</p>
+      <p class="section-meta">Last updated: June 2026 · <a href="https://metro.net" target="_blank" rel="noopener">Plan transit at metro.net</a> · <a href="https://la28.org" target="_blank" rel="noopener">LA28 transport info at la28.org</a></p>
+    </div>
+    <div class="disclaimer">
+      ⚠️ LA28 transport planning is ongoing. The official Games-time shuttle network, road closure zones, and security perimeters have not been fully confirmed as of June 2026. Information here reflects what Metro and LA28 have publicly announced. Check <a href="https://metro.net" target="_blank" rel="noopener">metro.net</a> and <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a> for updates closer to July 2028.
+    </div>
+    <div class="transport-grid">
+      <div class="transport-card">
+        <div class="tc-icon">🚇</div>
+        <h3>Metro Rail</h3>
+        <p>LA's expanding Metro connects most major Olympic venues. The B/D Lines serve Downtown, Koreatown, Hollywood, and the UCLA area. The E (Expo) Line connects Santa Monica to Downtown via Culver City and USC. The K Line serves Inglewood and SoFi Stadium. The A (Blue) Line connects to Long Beach.</p>
+        <a href="https://metro.net" target="_blank" rel="noopener" class="official-link">→ Plan your route at metro.net</a>
+      </div>
+      <div class="transport-card">
+        <div class="tc-icon">🚌</div>
+        <h3>Olympic Shuttle Network</h3>
+        <p>LA28 has committed to a venue-to-venue shuttle network for Games time. Specific routes, stops, and schedules have not been confirmed as of mid-2026. Check <a href="https://la28.org" target="_blank" rel="noopener" style="color:var(--gold);">la28.org</a> for official announcements when published. Do not plan event logistics around unconfirmed shuttle routes.</p>
+      </div>
+      <div class="transport-card">
+        <div class="tc-icon">✈️</div>
+        <h3>LAX Airport</h3>
+        <p>The LAX Automated People Mover is expected to connect all terminals to the Metro and car rental facilities before the Games. As of 2026 it remains in phased testing — check <a href="https://www.flylax.com" target="_blank" rel="noopener" style="color:var(--gold);">flylax.com</a> for current status before you travel. Budget 2.5 hours minimum for international arrivals. Terminals 7/8 and the Tom Bradley International Terminal (TBIT) handle the largest international flights.</p>
+        <a href="https://www.flylax.com" target="_blank" rel="noopener" class="official-link">→ LAX official info at flylax.com</a>
+      </div>
+      <div class="transport-card">
+        <div class="tc-icon">🚗</div>
+        <h3>Rideshare (Uber / Lyft)</h3>
+        <p>Rideshare is widely available but surge pricing during major event days will be significant. Designated rideshare pickup zones will operate at each Olympic venue — follow venue signage. Book at least 30 minutes before you need to depart from a major event. Have a backup plan.</p>
+      </div>
+      <div class="transport-card">
+        <div class="tc-icon">🚲</div>
+        <h3>Metro Bike Share &amp; Scooters</h3>
+        <p>Metro Bike Share operates across LA with stations near many transit hubs. Particularly useful for the Venice–Santa Monica corridor. Bird and Lime scooters are available in beach areas. Helmet use is legally required in LA. Monthly passes available for Metro Bike.</p>
+        <a href="https://bikeshare.metro.net" target="_blank" rel="noopener" class="official-link">→ Metro Bike info at bikeshare.metro.net</a>
+      </div>
+      <div class="transport-card">
+        <div class="tc-icon">🚆</div>
+        <h3>Regional Rail (Metrolink / Amtrak)</h3>
+        <p>Metrolink connects LA to Anaheim (30 min for Disneyland day trips), with Amtrak Pacific Surfliner reaching San Diego (2.5–3 hrs) and Santa Barbara (2 hrs). Book early — trains sell out during peak Olympics weeks. Metrolink connects to the Metro system at Union Station Downtown.</p>
+        <a href="https://metrolinktrains.com" target="_blank" rel="noopener" class="official-link">→ Metrolink at metrolinktrains.com</a>
+      </div>
+      <div class="transport-card">
+        <div class="tc-icon">🚗</div>
+        <h3>Driving in LA During the Games</h3>
+        <p>If you must drive: expect significant delays around all venue zones on event days. Road closures and security perimeters will affect major arterials including Figueroa, Sepulveda, and corridors around Inglewood. Parking at most venues will be extremely limited. Park-and-ride options with Metro connections are the most reliable approach.</p>
+      </div>
+      <div class="transport-card">
+        <div class="tc-icon">♿</div>
+        <h3>Accessibility</h3>
+        <p>All Metro stations are ADA accessible with elevators. LA28 has committed to accessible venue design at all sites. Metro's Paratransit service (Access Services) is available across LA County. Contact Metro for accessibility trip planning.</p>
+        <a href="https://metro.net/riding/accessibility" target="_blank" rel="noopener" class="official-link">→ Metro accessibility at metro.net</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- MID-PAGE NEWSLETTER BLOCK -->
+<div style="background: var(--navy); padding: 0 20px;">
+  <div style="max-width: 1300px; margin: 0 auto;">
+    <div class="newsletter-inline">
+      <h3>📬 Get LA Visitor Updates in Your Inbox</h3>
+      <p>Big events, transport news and LA28 ticket updates, weekly. No spam. Unsubscribe any time.</p>
+      <form class="nl-form-inline" onsubmit="handleNewsletterSignup(event)">
+        <input type="email" placeholder="your@email.com" required>
+        <button type="submit">Subscribe Free</button>
+      </form>
+    </div>
+  </div>
+</div>
+<!-- LA28 HUB -->
+<section id="la28" style="scroll-margin-top:60px">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>🏅 LA28 Olympics Hub</h2>
+      <p>The 2028 Olympic Games run July 14–30, 2028, and the Paralympic Games run August 15–27, 2028. Tickets are already being sold in phases, so 2027 is when most visitors will lock in plans. Everything we publish about the Games starts here.</p>
+      <p class="section-meta">Independent guide. Not affiliated with LA28, the IOC or the IPC. Official info: <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a></p>
+    </div>
+    <div class="grid-2" style="margin-bottom:36px">
+      <div class="card" id="la28-ticketing">
+        <div class="card-body">
+          <div class="venue-sport">LA28 ticketing · Updated December 5, 2026</div>
+          <h3>Where ticket sales stand</h3>
+          <p>More than 4 million Olympic tickets sold in the first drop (spring 2026), and a second drop ran from August 2026. LA28 says the next general-public sale comes in 2027 on a first-come, first-served basis, and Paralympic tickets go on sale for the first time in 2027. Exact dates have not been announced. Hospitality packages are sold separately through LA28's official provider.</p>
+          <p style="margin-top:10px"><a href="/blog/how-to-buy-la28-olympics-tickets-2027.html" style="color:var(--gold)">How to buy LA28 tickets in 2027 →</a> &nbsp;·&nbsp; <a href="https://la28.org/en/faqs/when-are-tickets-going-on-sale-for-the-la28-olympic-and-paralympic-games.html" target="_blank" rel="noopener" style="color:var(--gold)">LA28 official ticket FAQ</a></p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body">
+          <div class="venue-sport">Start planning</div>
+          <h3>Our most useful LA28 guides</h3>
+          <p><a href="/blog/when-to-book-hotels-la28.html" style="color:var(--gold)">When to book hotels for LA28</a><br>
+          <a href="/blog/where-to-stay-by-la28-venue-zone.html" style="color:var(--gold)">Where to stay by venue zone</a><br>
+          <a href="/blog/la28-venue-zones-explained.html" style="color:var(--gold)">LA28 venue zones explained</a><br>
+          <a href="/blog/la28-opening-closing-ceremony-guide.html" style="color:var(--gold)">Opening and Closing Ceremony guide</a><br>
+          <a href="/blog/la28-paralympics-visitor-guide.html" style="color:var(--gold)">Paralympics visitor guide</a><br>
+          <a href="/blog/new-sports-la28-where-to-watch.html" style="color:var(--gold)">New sports at LA28 and where to watch</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- VENUES -->
+<section id="venues">
+  <div class="section-inner">
+    <div class="section-header">
+      <h3 style="color:var(--white);font-size:1.3rem;margin-bottom:8px">🏟️ Key LA28 Venues</h3>
+      <p>These are the venues currently confirmed for the 2028 Summer Olympics, based on publicly available LA28 announcements. Venue assignments, capacities, and schedules may still change between now and July 2028.</p>
+      <p class="section-meta">Last checked: December 2026 &bull; Sources: <a href="https://la28.org" target="_blank" rel="noopener">la28.org official announcements</a></p>
+    </div>
+    <div class="disclaimer">
+      ⚠️ <strong>Important:</strong> Venue and event information is based on LA28 announcements current as of December 2026. Official event schedules and ticketing will be released by LA28. Do not rely on this page for ticketing decisions. Always verify at <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a>.
+    </div>
+    <div class="grid-3" id="venues-grid">
+      <div class="card" data-zone="downtown">
+        <div class="card-img">🏟️</div>
+        <div class="card-body">
+          <div class="venue-sport">Athletics (track &amp; field) · Ceremonies</div>
+          <h3>LA Memorial Coliseum</h3>
+          <p>The 1932 and 1984 Olympic stadium returns for track and field, and shares the Opening Ceremony with SoFi Stadium. In Exposition Park, on the Metro E Line.</p>
+          <div class="tags"><span class="tag">Exposition Park</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="inglewood">
+        <div class="card-img">🏊</div>
+        <div class="card-body">
+          <div class="venue-sport">Swimming · Opening Ceremony</div>
+          <h3><a href="/venues/sofi-stadium.html" style="color:inherit">SoFi Stadium</a></h3>
+          <p>Swimming moves into the NFL stadium on a temporary pool, and SoFi co-hosts the Opening Ceremony with the Coliseum. Also hosts Super Bowl LXI on Feb 14, 2027.</p>
+          <div class="tags"><span class="tag">Inglewood</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="inglewood">
+        <div class="card-img">🏀</div>
+        <div class="card-body">
+          <div class="venue-sport">Basketball</div>
+          <h3>Intuit Dome</h3>
+          <p>The Clippers' new arena next to SoFi Stadium hosts Olympic basketball.</p>
+          <div class="tags"><span class="tag">Inglewood</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="downtown">
+        <div class="card-img">🤸</div>
+        <div class="card-body">
+          <div class="venue-sport">Gymnastics · Boxing finals</div>
+          <h3><a href="/venues/crypto-arena.html" style="color:inherit">Crypto.com Arena</a></h3>
+          <p>Downtown's big arena at L.A. LIVE. LA28 moved gymnastics here, and boxing finals are scheduled here too.</p>
+          <div class="tags"><span class="tag">Downtown LA</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="downtown">
+        <div class="card-img">⚾</div>
+        <div class="card-body">
+          <div class="venue-sport">Baseball</div>
+          <h3>Dodger Stadium</h3>
+          <p>Baseball returns to the Olympic program at one of the most famous ballparks in the US.</p>
+          <div class="tags"><span class="tag">Elysian Park</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="pasadena">
+        <div class="card-img">⚽</div>
+        <div class="card-body">
+          <div class="venue-sport">Football (soccer)</div>
+          <h3><a href="/venues/rose-bowl.html" style="color:inherit">Rose Bowl Stadium</a></h3>
+          <p>Pasadena's historic stadium in the foothills, host of the 1994 World Cup Final and 1984 Olympic soccer.</p>
+          <div class="tags"><span class="tag">Pasadena</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="longbeach">
+        <div class="card-img">🏐</div>
+        <div class="card-body">
+          <div class="venue-sport">Beach volleyball</div>
+          <h3><a href="/neighborhoods/long-beach.html" style="color:inherit">Alamitos Beach</a></h3>
+          <p>A temporary stadium on the sand in Long Beach.</p>
+          <div class="tags"><span class="tag">Long Beach</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="longbeach">
+        <div class="card-img">🧗</div>
+        <div class="card-body">
+          <div class="venue-sport">Shooting · Sport climbing</div>
+          <h3><a href="/neighborhoods/long-beach.html" style="color:inherit">Long Beach Convention Center</a></h3>
+          <p>Target shooting and sport climbing, a short walk from downtown Long Beach hotels.</p>
+          <div class="tags"><span class="tag">Long Beach</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="valley">
+        <div class="card-img">🛹</div>
+        <div class="card-body">
+          <div class="venue-sport">3x3 basketball · BMX · Skateboarding · Modern pentathlon</div>
+          <h3>Sepulveda Basin</h3>
+          <p>A cluster of temporary venues in the San Fernando Valley for the urban sports.</p>
+          <div class="tags"><span class="tag">San Fernando Valley</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="orange">
+        <div class="card-img">🏐</div>
+        <div class="card-body">
+          <div class="venue-sport">Volleyball</div>
+          <h3>Honda Center</h3>
+          <p>Indoor volleyball in Anaheim, home of the NHL's Ducks.</p>
+          <div class="tags"><span class="tag">Anaheim</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="pasadena">
+        <div class="card-img">🐎</div>
+        <div class="card-body">
+          <div class="venue-sport">Equestrian</div>
+          <h3>Santa Anita Park</h3>
+          <p>The historic racetrack in Arcadia, about 20 minutes east of Pasadena.</p>
+          <div class="tags"><span class="tag">Arcadia</span></div>
+        </div>
+      </div>
+      <div class="card" data-zone="westside">
+        <div class="card-img">🏃</div>
+        <div class="card-body">
+          <div class="venue-sport">Triathlon · Marathon &amp; road cycling starts</div>
+          <h3><a href="/neighborhoods/venice-santa-monica.html" style="color:inherit">Venice Beach</a></h3>
+          <p>The boardwalk becomes the start line for the road events.</p>
+          <div class="tags"><span class="tag">Venice</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="section-meta" style="margin-top:18px">Venue plan from LA28 announcements as reported by <a href="https://www.nbcsports.com/olympics/news/la-2028-olympics-venues-schedule" target="_blank" rel="noopener">NBC Sports</a> and <a href="https://www.nbclosangeles.com/news/national-international/la-olympics-2028-event-venues/" target="_blank" rel="noopener">NBC Los Angeles</a>. Full list and changes: <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a>.</p>
+  </div>
+</section>
+<!-- ITINERARY BUILDER -->
+<section id="itinerary" style="background: var(--navy-mid);">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>🗺️ Build Your LA Trip Day by Day</h2>
       <p>LA is spread across hundreds of square miles. A badly planned day means hours between stops. Use this planner to cluster your stops, build a realistic schedule, and get a shareable itinerary.</p>
       <p class="section-meta">Travel time estimates are approximate. Venue event days will affect transport significantly. <a href="https://metro.net" target="_blank" rel="noopener">Plan transit at metro.net</a></p>
     </div>
@@ -620,7 +931,7 @@
       <div class="sample-card">
         <div class="sample-type">Sports Fan · 7 Days</div>
         <h3>The Full Games Experience</h3>
-        <p>Opening Ceremony, athletics at SoFi, basketball finals, gymnastics at UCLA, soccer at the Rose Bowl. Built around event days with dining near each venue.</p>
+        <p>Opening Ceremony, swimming at SoFi Stadium, track and field at the Coliseum, basketball at Intuit Dome, soccer at the Rose Bowl. Built around event days with dining near each venue.</p>
         <button class="btn-load" onclick="loadSampleItinerary('sportsfan')">Load This Itinerary</button>
       </div>
       <div class="sample-card">
@@ -807,169 +1118,8 @@
     </div>
   </div>
 </section>
-<!-- MID-PAGE NEWSLETTER BLOCK -->
-<div style="background: var(--navy); padding: 0 20px;">
-  <div style="max-width: 1300px; margin: 0 auto;">
-    <div class="newsletter-inline">
-      <h3>📬 Get LA28 Planning Updates in Your Inbox</h3>
-      <p>Transport news, venue updates, and insider tips — weekly as 2028 approaches. No spam. Unsubscribe any time.</p>
-      <form class="nl-form-inline" onsubmit="handleNewsletterSignup(event)">
-        <input type="email" placeholder="your@email.com" required>
-        <button type="submit">Subscribe Free</button>
-      </form>
-    </div>
-  </div>
-</div>
-<!-- DINING -->
-<section id="dining" style="background: var(--navy-mid);">
-  <div class="section-inner">
-    <div class="section-header">
-      <h2>🍽️ Where to Eat in LA: A Practical Guide for 2028 Visitors</h2>
-      <p>LA's restaurant scene is genuinely one of the best in the world — not because of Michelin coverage, but because of the range and the immigrant communities who built it. These are places we'd send our own families to.</p>
-      <p class="section-meta">Last updated: June 2026 · Restaurants change fast. Always check hours and reservations directly. <a href="mailto:info@thelacityguide.com">Suggest a restaurant</a></p>
-    </div>
-    <div class="disclaimer">
-      We do not accept payment for placement in this guide. Restaurants marked <strong>Partner</strong> have paid for a sponsored listing. Everything else is independent editorial judgment.
-    </div>
-    <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterRestaurants('all')">All</button>
-      <button class="filter-btn" onclick="filterRestaurants('finedining')">Fine Dining</button>
-      <button class="filter-btn" onclick="filterRestaurants('korean')">Korean BBQ</button>
-      <button class="filter-btn" onclick="filterRestaurants('mexican')">Mexican</button>
-      <button class="filter-btn" onclick="filterRestaurants('seafood')">Seafood</button>
-      <button class="filter-btn" onclick="filterRestaurants('casual')">Casual</button>
-      <button class="filter-btn" onclick="filterRestaurants('latenight')">Late Night</button>
-    </div>
-    <div class="grid-3" id="restaurants-grid">
-      <div class="restaurant-card" data-cat="finedining seafood">
-        <div class="rest-header"><span class="rest-name">Providence</span><span class="rest-price">$$$$</span></div>
-        <div class="rest-cuisine">Seafood / Fine Dining · Hollywood</div>
-        <p class="rest-desc">Two Michelin stars. Michael Cimarusti's sustainable seafood tasting menu is the most technically accomplished restaurant in LA. Reservations open months in advance — book before you book your flights.</p>
-        <div class="tags"><span class="tag">Michelin ⭐⭐</span><span class="tag">Seafood</span><span class="tag">Reserve Ahead</span></div>
-        <div class="rest-meta">🕐 Tue–Sat dinner · 📞 Reserve via OpenTable or direct</div>
-      </div>
-      <div class="restaurant-card" data-cat="mexican casual">
-        <div class="rest-header"><span class="rest-name">Guelaguetza</span><span class="rest-price">$$</span></div>
-        <div class="rest-cuisine">Oaxacan Mexican · Koreatown</div>
-        <p class="rest-desc">The best Oaxacan food outside of Oaxaca itself. Mole negro made the way families make it at home, tlayudas, and a mezcal list that is better than you'd expect on Olympic Blvd. Family-owned since 1994.</p>
-        <div class="tags"><span class="tag">Family-Owned</span><span class="tag">Authentic</span><span class="tag">Mezcal</span></div>
-        <div class="rest-meta">🕐 Wed–Mon lunch &amp; dinner · No reservation needed most nights</div>
-      </div>
-      <div class="restaurant-card" data-cat="finedining">
-        <div class="rest-header"><span class="rest-name">Nobu Malibu</span><span class="rest-price">$$$$</span></div>
-        <div class="rest-cuisine">Japanese Fusion · Malibu</div>
-        <p class="rest-desc">Celebrity hotspot perched directly over the Pacific. The black cod with miso is what it has always been — one of the great restaurant dishes in the US. Best experienced at lunch on a clear day. Worth the drive.</p>
-        <div class="tags"><span class="tag">Ocean Views</span><span class="tag">Celebrity</span><span class="tag">Reserve Ahead</span></div>
-        <div class="rest-meta">🕐 Daily lunch &amp; dinner · Reserve via OpenTable well in advance</div>
-      </div>
-      <div class="restaurant-card" data-cat="mexican casual latenight">
-        <div class="rest-header"><span class="rest-name">Leo's Tacos Truck</span><span class="rest-price">$</span></div>
-        <div class="rest-cuisine">Mexican Street Food · Multiple Locations</div>
-        <p class="rest-desc">The al pastor tacos that locals consistently cite as the best in LA. The spit-roasted pork, the pineapple, the tortilla — it is that simple and that good. Cash only. Moves nightly — follow <strong>@leostacostruckla</strong> on Instagram for current location.</p>
-        <div class="tags"><span class="tag">Street Food</span><span class="tag">Late Night</span><span class="tag">Cash Only</span></div>
-        <div class="rest-meta">🕐 Evening &amp; late night · Exact location varies by day</div>
-      </div>
-      <div class="restaurant-card" data-cat="casual finedining">
-        <div class="rest-header"><span class="rest-name">Jon &amp; Vinny's</span><span class="rest-price">$$$</span></div>
-        <div class="rest-cuisine">Italian-American · Fairfax / West Hollywood</div>
-        <p class="rest-desc">The most consistently loved Italian restaurant in LA. Excellent pasta, wood-fired pizza, and a room that captures the casual confidence of the city at its best. Also has a very good AM deli counter for lunch.</p>
-        <div class="tags"><span class="tag">Pasta</span><span class="tag">Trendy</span><span class="tag">Dinner</span></div>
-        <div class="rest-meta">🕐 Daily lunch &amp; dinner · Reservations recommended for weekends</div>
-      </div>
-      <div class="restaurant-card" data-cat="casual">
-        <div class="rest-header"><span class="rest-name">Gjusta</span><span class="rest-price">$$</span></div>
-        <div class="rest-cuisine">California Bakery / Deli · Venice</div>
-        <p class="rest-desc">The best bread in LA, excellent house-cured meats, and a menu that changes constantly. A good early morning or lunchtime stop when you're on the Westside. Expect a line on weekends — it moves quickly.</p>
-        <div class="tags"><span class="tag">Bakery</span><span class="tag">Deli</span><span class="tag">Venice</span></div>
-        <div class="rest-meta">🕐 Daily 7am–6pm · No reservations — walk-in only</div>
-      </div>
-      <div class="restaurant-card" data-cat="casual latenight">
-        <div class="rest-header"><span class="rest-name">Howlin' Ray's</span><span class="rest-price">$$</span></div>
-        <div class="rest-cuisine">Nashville Hot Chicken · Chinatown / Pasadena</div>
-        <p class="rest-desc">The hot chicken shop that genuinely changed how LA thinks about fried chicken. Lines around the block at the Chinatown location. Order the Howlin' level only if you have a real tolerance for heat. The Nashville level is plenty.</p>
-        <div class="tags"><span class="tag">Spicy</span><span class="tag">Lines Expected</span><span class="tag">Chinatown</span></div>
-        <div class="rest-meta">🕐 Tue–Sun 11am–4pm or sold out · Arrive early</div>
-      </div>
-      <div class="restaurant-card" data-cat="seafood finedining">
-        <div class="rest-header"><span class="rest-name">Water Grill</span><span class="rest-price">$$$$</span></div>
-        <div class="rest-cuisine">Seafood Fine Dining · Downtown LA</div>
-        <p class="rest-desc">Downtown LA's best seafood restaurant. The Grand Plateau — Dungeness crab, oysters, and Maine lobster — is the quintessential LA celebration meal. Reliable, classic, excellent service. Good pre-Crypto.com Arena option.</p>
-        <div class="tags"><span class="tag">Business Dining</span><span class="tag">Classic</span><span class="tag">Downtown</span></div>
-        <div class="rest-meta">🕐 Daily lunch &amp; dinner · Reserve via OpenTable</div>
-      </div>
-      <div class="restaurant-card" data-cat="korean latenight">
-        <div class="rest-header"><span class="rest-name">Hanwoori Korean BBQ</span><span class="rest-price">$$$</span></div>
-        <div class="rest-cuisine">Korean BBQ · Koreatown</div>
-        <p class="rest-desc">Table-top BBQ with prime wagyu galbi, unlimited banchan, and soju until early morning. Open until 3am. Good for groups. The Koreatown late-night experience at its most reliable.</p>
-        <div class="tags"><span class="tag">Late Night</span><span class="tag">Group Friendly</span><span class="tag">Koreatown</span></div>
-        <div class="rest-meta">🕐 Daily 11am–3am · No reservation — walk-in</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TRANSPORT -->
-<section id="transport">
-  <div class="section-inner">
-    <div class="section-header">
-      <h2>🚇 Getting Around LA During the 2028 Olympics</h2>
-      <p>LA traffic is bad enough on a normal Tuesday. During the Games — with road closures, security perimeters, and hundreds of thousands of additional visitors daily — driving will be significantly harder. Plan your transport before you plan your events.</p>
-      <p class="section-meta">Last updated: June 2026 · <a href="https://metro.net" target="_blank" rel="noopener">Plan transit at metro.net</a> · <a href="https://la28.org" target="_blank" rel="noopener">LA28 transport info at la28.org</a></p>
-    </div>
-    <div class="disclaimer">
-      ⚠️ LA28 transport planning is ongoing. The official Games-time shuttle network, road closure zones, and security perimeters have not been fully confirmed as of June 2026. Information here reflects what Metro and LA28 have publicly announced. Check <a href="https://metro.net" target="_blank" rel="noopener">metro.net</a> and <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a> for updates closer to July 2028.
-    </div>
-    <div class="transport-grid">
-      <div class="transport-card">
-        <div class="tc-icon">🚇</div>
-        <h3>Metro Rail</h3>
-        <p>LA's expanding Metro connects most major Olympic venues. The B/D Lines serve Downtown, Koreatown, Hollywood, and the UCLA area. The E (Expo) Line connects Santa Monica to Downtown via Culver City and USC. The K Line serves Inglewood and SoFi Stadium. The A (Blue) Line connects to Long Beach.</p>
-        <a href="https://metro.net" target="_blank" rel="noopener" class="official-link">→ Plan your route at metro.net</a>
-      </div>
-      <div class="transport-card">
-        <div class="tc-icon">🚌</div>
-        <h3>Olympic Shuttle Network</h3>
-        <p>LA28 has committed to a venue-to-venue shuttle network for Games time. Specific routes, stops, and schedules have not been confirmed as of mid-2026. Check <a href="https://la28.org" target="_blank" rel="noopener" style="color:var(--gold);">la28.org</a> for official announcements when published. Do not plan event logistics around unconfirmed shuttle routes.</p>
-      </div>
-      <div class="transport-card">
-        <div class="tc-icon">✈️</div>
-        <h3>LAX Airport</h3>
-        <p>The LAX Automated People Mover is expected to connect all terminals to the Metro and car rental facilities before the Games. As of 2026 it remains in phased testing — check <a href="https://www.flylax.com" target="_blank" rel="noopener" style="color:var(--gold);">flylax.com</a> for current status before you travel. Budget 2.5 hours minimum for international arrivals. Terminals 7/8 and the Tom Bradley International Terminal (TBIT) handle the largest international flights.</p>
-        <a href="https://www.flylax.com" target="_blank" rel="noopener" class="official-link">→ LAX official info at flylax.com</a>
-      </div>
-      <div class="transport-card">
-        <div class="tc-icon">🚗</div>
-        <h3>Rideshare (Uber / Lyft)</h3>
-        <p>Rideshare is widely available but surge pricing during major event days will be significant. Designated rideshare pickup zones will operate at each Olympic venue — follow venue signage. Book at least 30 minutes before you need to depart from a major event. Have a backup plan.</p>
-      </div>
-      <div class="transport-card">
-        <div class="tc-icon">🚲</div>
-        <h3>Metro Bike Share &amp; Scooters</h3>
-        <p>Metro Bike Share operates across LA with stations near many transit hubs. Particularly useful for the Venice–Santa Monica corridor. Bird and Lime scooters are available in beach areas. Helmet use is legally required in LA. Monthly passes available for Metro Bike.</p>
-        <a href="https://bikeshare.metro.net" target="_blank" rel="noopener" class="official-link">→ Metro Bike info at bikeshare.metro.net</a>
-      </div>
-      <div class="transport-card">
-        <div class="tc-icon">🚆</div>
-        <h3>Regional Rail (Metrolink / Amtrak)</h3>
-        <p>Metrolink connects LA to Anaheim (30 min for Disneyland day trips), with Amtrak Pacific Surfliner reaching San Diego (2.5–3 hrs) and Santa Barbara (2 hrs). Book early — trains sell out during peak Olympics weeks. Metrolink connects to the Metro system at Union Station Downtown.</p>
-        <a href="https://metrolinktrains.com" target="_blank" rel="noopener" class="official-link">→ Metrolink at metrolinktrains.com</a>
-      </div>
-      <div class="transport-card">
-        <div class="tc-icon">🚗</div>
-        <h3>Driving in LA During the Games</h3>
-        <p>If you must drive: expect significant delays around all venue zones on event days. Road closures and security perimeters will affect major arterials including Figueroa, Sepulveda, and corridors around Inglewood. Parking at most venues will be extremely limited. Park-and-ride options with Metro connections are the most reliable approach.</p>
-      </div>
-      <div class="transport-card">
-        <div class="tc-icon">♿</div>
-        <h3>Accessibility</h3>
-        <p>All Metro stations are ADA accessible with elevators. LA28 has committed to accessible venue design at all sites. Metro's Paratransit service (Access Services) is available across LA County. Contact Metro for accessibility trip planning.</p>
-        <a href="https://metro.net/riding/accessibility" target="_blank" rel="noopener" class="official-link">→ Metro accessibility at metro.net</a>
-      </div>
-    </div>
-  </div>
-</section>
 <!-- DAY TRIPS -->
-<section id="daytrips" style="background: var(--navy-mid);">
+<section id="daytrips">
   <div class="section-inner">
     <div class="section-header">
       <h2>🚗 Day Trips from LA: What's Worth the Drive</h2>
@@ -1157,8 +1307,8 @@
 <section id="advertise" style="background: var(--navy-mid);">
   <div class="section-inner">
     <div class="section-header">
-      <h2>📢 Reach Visitors Planning Their LA 2028 Trip Right Now</h2>
-      <p>Most visitors start planning 12–24 months before arrival. This is when they choose hotels, book transport, and shortlist restaurants. Your brand needs to be visible at that planning moment — not after they've already booked.</p>
+      <h2>📢 Reach Visitors Planning Their LA Trip Right Now</h2>
+      <p>Visitors come to LA all year: for game days at SoFi Stadium, concerts, conventions, Super Bowl LXI in February 2027, and the 2028 Olympic and Paralympic Games. They choose hotels and shortlist restaurants while they plan. Your business needs to be visible at that planning moment, not after they have already booked.</p>
       <p class="section-meta">All inquiries: <a href="mailto:info@thelacityguide.com">info@thelacityguide.com</a> &bull; We respond within 24 hours</p>
     </div>
 
@@ -1477,8 +1627,8 @@
 </section><!-- NEWSLETTER -->
 <div class="newsletter-section">
   <div class="newsletter-inner">
-    <h2>Get LA28 Updates in Your Inbox</h2>
-    <p>Venue news, transport updates, ticket alerts, and insider tips — delivered weekly as 2028 approaches. No spam. Unsubscribe any time.</p>
+    <h2>Get LA Visitor Updates in Your Inbox</h2>
+    <p>Big events, new openings, transport changes and LA28 ticket news, delivered weekly. No spam. Unsubscribe any time.</p>
     <form class="nl-form" onsubmit="handleNewsletterSignup(event)">
       <input type="email" placeholder="your@email.com" required>
       <button type="submit">Subscribe Free</button>
