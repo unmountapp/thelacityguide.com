@@ -13,7 +13,7 @@ The LA City Guide is a comprehensive visitor companion built for the LA 2028 Oly
 ## ✨ Features
 
 - **Neighborhood Deep Dives** — Koreatown, Leimert Park, Arts District, Echo Park, Boyle Heights, and more
-- **Olympic Venue Guide** — All 13 LA28 venues with transit, parking, and nearby dining
+- **Olympic Venue Guide** — Key LA28 venues with transit, parking, and nearby dining
 - **AI Itinerary Builder** — Personalized day-by-day LA plans based on your dates and interests
 - **Eat Like a Local** — Real restaurant picks: Roscoe's, Bestia, Buka Nigerian, Grand Central Market
 - **Getting Around** — Metro, bikeshare, rideshare, and Metrolink guides

@@ -248,15 +248,15 @@ export const itineraries = {
       },
       {
         day: 2,
-        theme: "Track & Field at SoFi",
+        theme: "Track & Field at the Coliseum",
         morning: {
           activity: "Recovery morning — coffee in Arts District",
           cost: "$8–12"
         },
         afternoon: {
-          activity: "Athletics (Track & Field) at SoFi Stadium",
-          transport: "C Line from DTLA",
-          booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp"
+          activity: "Athletics (Track & Field) at the LA Memorial Coliseum",
+          transport: "E Line from DTLA to Expo Park/USC",
+          booking_url: "https://thelacityguide.com/blog/la28-venue-guide.html?ref=mcp"
         },
         evening: {
           activity: "Post-event dinner in Koreatown — KBBQ at Park's BBQ",
