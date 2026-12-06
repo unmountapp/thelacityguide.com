@@ -60,13 +60,8 @@
 <!-- Venues -->
 <url><loc>https://thelacityguide.com/venues/sofi-stadium.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/venues/crypto-arena.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://thelacityguide.com/venues/ucla-campus.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/venues/rose-bowl.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://thelacityguide.com/venues/dignity-health-sports-park.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/venues/honda-center.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/venues/long-beach-arena.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/venues/santa-anita-park.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/venues/el-dorado-park.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
 <!-- Neighborhoods -->
 <url><loc>https://thelacityguide.com/neighborhoods/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -82,7 +77,6 @@
 <url><loc>https://thelacityguide.com/transport/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/transport/metro.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://thelacityguide.com/transport/lax-airport.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://thelacityguide.com/transport/rideshare.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
 <!-- International -->
 <url><loc>https://thelacityguide.com/international/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>

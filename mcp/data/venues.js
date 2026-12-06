@@ -4,40 +4,40 @@ export const venues = {
     id: "sofi-stadium",
     name: "SoFi Stadium",
     aka: ["SoFi", "Hollywood Park"],
-    sports: ["Athletics (Track & Field)", "Football (Opening/Closing Ceremonies)"],
+    sports: ["Swimming", "Opening Ceremony (shared with the Coliseum)"],
     address: "1001 Stadium Dr, Inglewood, CA 90301",
     capacity: 70240,
     zone: "Inglewood / South Bay",
     coordinates: { lat: 33.9535, lng: -118.3392 },
     transport: {
-      metro: { line: "C Line (Green)", station: "Hawthorne/Lennox", walk: "15 min" },
+      metro: { line: "K Line", station: "Downtown Inglewood", walk: "About 1.5 mi; use the event-day shuttle (confirm at metro.net)" },
       lax: { drive: "10 min", rideshare_est: "$12–18" },
-      downtown_la: { metro: "45 min via C Line + transfer", rideshare_est: "$28–40" },
-      santa_monica: { metro: "50 min via E+C lines", rideshare_est: "$30–45" },
+      downtown_la: { metro: "E Line to Expo/Crenshaw, then K Line to Downtown Inglewood", rideshare_est: "$28–40" },
+      santa_monica: { metro: "E Line to Expo/Crenshaw, then K Line to Downtown Inglewood", rideshare_est: "$30–45" },
       parking: "Limited event parking $40–60. Use Metro."
     },
     nearby: {
       hotels: [
-        { name: "Marriott Los Angeles LAX", stars: 4, walk: "20 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp#hotels" },
-        { name: "Hilton Los Angeles Airport", stars: 4, walk: "25 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp#hotels" },
-        { name: "Renaissance Los Angeles Airport Hotel", stars: 4, walk: "22 min", booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp#hotels" }
+        { name: "Marriott Los Angeles LAX", stars: 4, distance: "LAX hotel area, a short drive", booking_url: "https://thelacityguide.com/venues/sofi-stadium.html?ref=mcp#hotels" },
+        { name: "Hilton Los Angeles Airport", stars: 4, distance: "LAX hotel area, a short drive", booking_url: "https://thelacityguide.com/venues/sofi-stadium.html?ref=mcp#hotels" },
+        { name: "Renaissance Los Angeles Airport Hotel", stars: 4, distance: "LAX hotel area, a short drive", booking_url: "https://thelacityguide.com/venues/sofi-stadium.html?ref=mcp#hotels" }
       ],
       food: ["In-N-Out Burger (10 min)", "Inglewood Park Casino dining (5 min)", "Crenshaw Blvd restaurant corridor (15 min)"],
       experiences: ["YouTube Theater (adjacent)", "Kia Forum (10 min walk)", "Hollywood Park Casino"]
     },
     tips: [
-      "Take the C Line — event-day rideshare surge can be $80+ for a $15 normal trip",
+      "Take Metro plus the event-day shuttle — rideshare surges sharply after big events",
       "Gates open 90 min before events. Arrive early for best transit connection timing.",
-      "The stadium has a fully retractable roof — it will be climate-controlled for July events"
+      "SoFi has a fixed translucent canopy roof with open sides — dress for summer heat"
     ],
-    source_url: "https://thelacityguide.com/venues/sofi-stadium"
+    source_url: "https://thelacityguide.com/venues/sofi-stadium.html"
   },
 
   "la-memorial-coliseum": {
     id: "la-memorial-coliseum",
     name: "LA Memorial Coliseum",
     aka: ["The Coliseum", "USC Coliseum"],
-    sports: ["Athletics (Marathon finish)", "Rugby Sevens"],
+    sports: ["Athletics (Track & Field)", "Opening and Closing Ceremonies"],
     address: "3911 S Figueroa St, Los Angeles, CA 90037",
     capacity: 77500,
     zone: "Exposition Park / South LA",
@@ -69,7 +69,7 @@ export const venues = {
     id: "crypto-com-arena",
     name: "Crypto.com Arena",
     aka: ["Crypto Arena", "Staples Center"],
-    sports: ["Basketball", "Boxing", "Weightlifting"],
+    sports: ["Gymnastics (artistic, trampoline)", "Boxing (finals)"],
     address: "1111 S Figueroa St, Los Angeles, CA 90015",
     capacity: 20000,
     zone: "Downtown LA",
@@ -102,7 +102,7 @@ export const venues = {
     id: "rose-bowl",
     name: "Rose Bowl Stadium",
     aka: ["The Rose Bowl"],
-    sports: ["Football (Soccer)", "Archery"],
+    sports: ["Football (Soccer)"],
     address: "1001 Rose Bowl Dr, Pasadena, CA 91103",
     capacity: 92542,
     zone: "Pasadena",
@@ -135,15 +135,15 @@ export const venues = {
     id: "intuit-dome",
     name: "Intuit Dome",
     aka: ["Clippers Arena"],
-    sports: ["Gymnastics", "Basketball"],
+    sports: ["Basketball"],
     address: "3900 W Century Blvd, Inglewood, CA 90303",
     capacity: 18000,
     zone: "Inglewood / South Bay",
     coordinates: { lat: 33.9578, lng: -118.3418 },
     transport: {
-      metro: { line: "C Line (Green)", station: "Hawthorne/Lennox", walk: "12 min" },
+      metro: { line: "K Line", station: "Downtown Inglewood", walk: "About 1.5 mi; use event shuttles (confirm at metro.net)" },
       lax: { drive: "8 min", rideshare_est: "$10–15" },
-      downtown_la: { metro: "45 min via C Line", rideshare_est: "$28–40" },
+      downtown_la: { metro: "E Line to Expo/Crenshaw, then K Line", rideshare_est: "$28–40" },
       parking: "Hollywood Park structures, $35–50"
     },
     nearby: {
@@ -157,7 +157,7 @@ export const venues = {
     tips: [
       "Brand new venue opened 2024 — the most modern arena at the Games",
       "Indoor, fully air-conditioned — the best venue for hot days",
-      "Share the C Line trip with SoFi Stadium visitors"
+      "Shares Metro and shuttle routes with SoFi Stadium — expect crowds on double-event days"
     ],
     source_url: "https://thelacityguide.com/blog/la28-venue-guide"
   },
@@ -166,7 +166,7 @@ export const venues = {
     id: "long-beach-arena",
     name: "Long Beach Arena",
     aka: ["Long Beach Convention Center Arena"],
-    sports: ["Volleyball", "Water Polo"],
+    sports: ["Handball"],
     address: "300 E Ocean Blvd, Long Beach, CA 90802",
     capacity: 13000,
     zone: "Long Beach",
@@ -198,7 +198,7 @@ export const venues = {
     id: "ucla-campus",
     name: "UCLA Campus Venues",
     aka: ["UCLA", "Pauley Pavilion", "UCLA Tennis Center", "Drake Stadium"],
-    sports: ["Basketball", "Tennis", "Track & Field (preliminary)"],
+    sports: ["Olympic and Paralympic Village (no competition events)"],
     address: "405 Hilgard Ave, Los Angeles, CA 90095",
     capacity: { pauley: 13800, tennis: 7200 },
     zone: "Westside / Westwood",
