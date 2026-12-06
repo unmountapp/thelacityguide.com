@@ -2,7 +2,7 @@
 
 **MCP Server** · [The LA City Guide](https://thelacityguide.com)
 
-The definitive AI toolkit for the 2028 Los Angeles Olympics. Connect your AI agent to real-time venue, transport, neighborhood, and itinerary data curated by locals who know the city.
+A free, read-only MCP server for planning a visit to the LA 2028 Olympic and Paralympic Games. Connect your AI agent to hand-curated venue, transport, neighborhood and itinerary information from The LA City Guide. Independent guide, not affiliated with LA28 or the IOC; always confirm schedules at la28.org.
 
 **MCP Endpoint:** `https://la28-agent-kit.thelacityguide.workers.dev/mcp`
 

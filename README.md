@@ -8,7 +8,7 @@
 
 ## 🏆 About
 
-The LA City Guide is a comprehensive visitor companion built for the LA 2028 Olympics and beyond. With 1.5M+ international visitors expected during the Olympic window and $18B in projected economic impact, we're building the definitive local-written guide to Los Angeles.
+The LA City Guide is a comprehensive visitor companion built for the LA 2028 Olympics and beyond. It's an independent, locally written guide to venues, neighborhoods, transit and where to stay, and it isn't affiliated with LA28 or the IOC.
 
 ## ✨ Features
 
