@@ -31,8 +31,8 @@
 body{font-family:'Segoe UI',Arial,sans-serif;color:#1a1a2e;line-height:1.6;background:#fff}
 a{color:#c9a84c;text-decoration:none}
 a:hover{text-decoration:underline}
-.alert-bar{background:#b8860b;color:#fff;text-align:center;padding:8px 16px;font-size:.85rem}
-.alert-bar a{color:#ffe066}
+.alert-bar{background:#7a5a07;color:#fff;text-align:center;padding:8px 16px;font-size:.85rem}
+.alert-bar a{color:#fff;text-decoration:underline}
 nav{background:#1a1a2e;position:sticky;top:0;z-index:999;padding:0 24px}
 .nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:58px}
 .nav-logo{color:#c9a84c;font-weight:700;font-size:1.1rem;letter-spacing:.5px}
@@ -41,7 +41,7 @@ nav{background:#1a1a2e;position:sticky;top:0;z-index:999;padding:0 24px}
 .nav-links a:hover{color:#c9a84c;text-decoration:none}
 .breadcrumb{background:#f4f1ea;padding:10px 24px;font-size:.82rem;color:#666}
 .breadcrumb a{color:#1a1a2e}
-.breadcrumb span{color:#c9a84c}
+.breadcrumb span{color:#6b5009}
 .page-hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 60%,#0f3460 100%);color:#fff;padding:56px 24px 40px}
 .page-hero-inner{max-width:1100px;margin:0 auto}
 .page-hero h1{font-size:2rem;font-weight:700;margin-bottom:10px;line-height:1.25}
@@ -67,7 +67,7 @@ nav{background:#1a1a2e;position:sticky;top:0;z-index:999;padding:0 24px}
 .info-card ul{list-style:none;padding:0}
 .info-card ul li{padding:4px 0;padding-left:16px;position:relative}
 .info-card ul li:before{content:"•";position:absolute;left:0;color:#c9a84c}
-.disclaimer-box{background:#fff8e1;border:1px solid #ffe082;border-radius:8px;padding:14px 18px;margin-bottom:24px;font-size:.85rem;color:#6d5000}
+.disclaimer-box a{text-decoration:underline}.disclaimer-box{background:#fff8e1;border:1px solid #ffe082;border-radius:8px;padding:14px 18px;margin-bottom:24px;font-size:.85rem;color:#6d5000}
 .disclaimer-box a{color:#6d5000;font-weight:600;text-decoration:underline}
 .cta-box{background:linear-gradient(135deg,#1a1a2e,#0f3460);color:#fff;border-radius:12px;padding:28px;text-align:center;margin-bottom:24px}
 .cta-box h3{font-size:1.15rem;font-weight:700;margin-bottom:8px}
@@ -75,7 +75,7 @@ nav{background:#1a1a2e;position:sticky;top:0;z-index:999;padding:0 24px}
 .btn{display:inline-block;padding:10px 22px;border-radius:6px;font-weight:600;font-size:.9rem;cursor:pointer;border:none;text-decoration:none}
 .btn-gold{background:#c9a84c;color:#1a1a2e}
 .btn-gold:hover{background:#b8960a;text-decoration:none}
-.btn-outline{border:1px solid #c9a84c;color:#c9a84c;background:transparent}
+.btn-outline{border:1px solid #80600d;color:#80600d;background:transparent}
 .btn-outline:hover{background:#c9a84c;color:#1a1a2e;text-decoration:none}
 .nearby-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .nearby-card{background:#f4f1ea;border-radius:8px;padding:14px}
@@ -97,7 +97,7 @@ footer{background:#1a1a2e;color:#b0b8d0;padding:36px 24px 20px;margin-top:60px}
 .footer-col h4{color:#c9a84c;font-size:.88rem;font-weight:700;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px}
 .footer-col a{display:block;color:#b0b8d0;font-size:.84rem;margin-bottom:6px}
 .footer-col a:hover{color:#c9a84c;text-decoration:none}
-.footer-bottom{border-top:1px solid #2a2a4e;padding-top:16px;font-size:.78rem;color:#7070a0;text-align:center}
+.footer-bottom{border-top:1px solid #2a2a4e;padding-top:16px;font-size:.78rem;color:#a4a4cc;text-align:center}
 @media(max-width:768px){
 .two-col{grid-template-columns:1fr}
 .nearby-grid{grid-template-columns:1fr}
@@ -107,7 +107,7 @@ footer{background:#1a1a2e;color:#b0b8d0;padding:36px 24px 20px;margin-top:60px}
 .main-col,.side-col{min-width:0}
 </style>
 <script src="/growth.js"></script>
-</head><body>
+<style>/* contrast fixes (WCAG AA) */.content-wrap a:not([class*="btn"]){color:#80600d}.content-wrap a:not([class*="btn"]):hover{color:#5c4508}.breadcrumb a{text-decoration:underline}</style><style>/* links in text are underlined so they don't rely on color alone */p a:not([class*="btn"]),.section-block li a:not([class*="btn"]),.info-card li a:not([class*="btn"]),article li a:not([class*="btn"]),.content-wrap li a:not([class*="btn"]),dd a,td a,.faq-a a{text-decoration:underline;text-underline-offset:2px}</style></head><body>
 <div class="alert-bar">Independent guide. Not affiliated with the NFL. Dates and ticket details come from official announcements and can change, so confirm with the organizer before you buy.</div>
 <nav>
   <div class="nav-inner">
@@ -241,7 +241,7 @@ footer{background:#1a1a2e;color:#b0b8d0;padding:36px 24px 20px;margin-top:60px}
     <div class="footer-grid">
       <div class="footer-col">
         <h4>The LA City Guide</h4>
-        <p style="font-size:.84rem;color:#7070a0;line-height:1.5">Independent visitor guide for Los Angeles Olympics 2028. Not affiliated with LA28, the IOC, or the City of Los Angeles.</p>
+        <p style="font-size:.84rem;color:#a4a4cc;line-height:1.5">Independent visitor guide for Los Angeles Olympics 2028. Not affiliated with LA28, the IOC, or the City of Los Angeles.</p>
       </div>
       <div class="footer-col">
         <h4>Olympic Venues</h4>

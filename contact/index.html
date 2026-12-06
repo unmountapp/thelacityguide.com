@@ -20,7 +20,7 @@ nav{background:#1a1a1a;border-bottom:1px solid #333;padding:0 24px;display:flex;
 h1{font-size:2rem;color:#fff;margin-bottom:8px}
 h2{font-size:1.3rem;color:#d4a843;margin:32px 0 12px}
 p{margin-bottom:16px;color:#ccc}
-.last-updated{font-size:.8rem;color:#666;margin-bottom:32px}
+.last-updated{font-size:.8rem;color:#a0a0a0;margin-bottom:32px}
 .form-group{margin-bottom:20px}
 .form-group label{display:block;color:#ccc;margin-bottom:6px;font-size:.9rem;font-weight:500}
 .form-group input,.form-group textarea,.form-group select{width:100%;background:#1a1a1a;border:1px solid #333;border-radius:6px;padding:10px 14px;color:#e8e8e8;font-size:.95rem;font-family:inherit}
@@ -43,7 +43,7 @@ footer{background:#111;border-top:1px solid #222;padding:40px 24px;margin-top:60
   <meta property="og:image" content="https://thelacityguide.com/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-</head>
+<style>/* links in text are underlined so they don't rely on color alone */p a:not([class*="btn"]),.section-block li a:not([class*="btn"]),.info-card li a:not([class*="btn"]),article li a:not([class*="btn"]),.content-wrap li a:not([class*="btn"]),dd a,td a,.faq-a a{text-decoration:underline;text-underline-offset:2px}</style></head>
 <body>
 <nav>
   <a class="nav-brand" href="/"><img src="/logo-mark.svg" alt="" width="28" height="28" style="width:1.6em;height:1.6em;vertical-align:middle;margin-right:.45em;border-radius:22%;display:inline-block">The LA City Guide</a>
@@ -151,23 +151,6 @@ footer{background:#111;border-top:1px solid #222;padding:40px 24px;margin-top:60
     Growth.lead({email:v('email'),context:'contact',name:v('name'),company:v('business'),
       message:[v('interest')||v('subject'),v('message')].filter(Boolean).join(' | ')}).then(function(ok){
       if(ok){f.innerHTML='<p style="font-size:1.05rem;color:#9eb89e;padding:16px 0">Thanks, your message is in. We reply within 2 to 3 business days.</p>';}
-      else{f.dataset.fallback='1';if(btn){btn.disabled=false;btn.textContent=label;}f.submit();}
-    });
-  });
-})();
-</script>
-<script>
-/* Save contact messages to the Growth Hub; fall back to the email app if that fails. */
-(function(){
-  var f=document.querySelector('form[name="contact"]'); if(!f) return;
-  f.addEventListener('submit',function(e){
-    if(!window.Growth||f.dataset.fallback) return;
-    e.preventDefault();
-    var v=function(n){var el=f.querySelector('[name="'+n+'"]');return el?el.value.trim():'';};
-    var btn=f.querySelector('button,[type=submit]'); var label=btn?btn.textContent:'';
-    if(btn){btn.disabled=true;btn.textContent='Sending...';}
-    Growth.lead({email:v('email'),context:'contact-'+(v('subject')||'general'),name:v('name'),message:v('message')}).then(function(ok){
-      if(ok){f.innerHTML='<p style="font-size:1.05rem;padding:16px 0">Thanks, your message is in. We reply within 2 to 3 business days.</p>';}
       else{f.dataset.fallback='1';if(btn){btn.disabled=false;btn.textContent=label;}f.submit();}
     });
   });

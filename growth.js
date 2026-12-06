@@ -32,7 +32,7 @@
 
   var q = new URLSearchParams(location.search), touch = {};
   ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"].forEach(function (k) { if (q.get(k)) touch[k] = q.get(k); });
-  if (Object.keys(touch).length) {
+  if (Object.keys(touch).length && readChoice() !== "denied") {
     if (!getCookie("g_first")) setCookie("g_first", JSON.stringify(touch), 90);
     setCookie("g_last", JSON.stringify(touch), 90);
   }
@@ -40,12 +40,35 @@
 
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+  // Consent: analytics off by default in the EEA, UK and Switzerland until the visitor accepts; ads storage always off.
+  var EEA = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"];
+  gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", region: EEA, wait_for_update: 500 });
+  gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
+  function readChoice() { try { return localStorage.getItem("g_consent") || ""; } catch (e) { return ""; } }
+  function saveChoice(v) { try { localStorage.setItem("g_consent", v); } catch (e) {} }
+  var choice = readChoice();
+  if (choice) gtag("consent", "update", { analytics_storage: choice === "granted" ? "granted" : "denied" });
+  function consentBanner() {
+    if (readChoice() || document.getElementById("g-consent")) return;
+    var b = document.createElement("div"); b.id = "g-consent"; b.setAttribute("role", "region"); b.setAttribute("aria-label", "Cookie choices");
+    b.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;background:#1a1a2e;color:#fff;padding:14px 16px;border-radius:10px;font:14px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3);display:flex;gap:12px;align-items:center;flex-wrap:wrap";
+    b.innerHTML = '<span style="flex:1;min-width:220px">We use analytics cookies to see which guides help visitors. No ads tracking. <a href="/privacy/" style="color:#f0c75e;text-decoration:underline">Privacy Policy</a></span>' +
+      '<button type="button" data-c="denied" style="background:transparent;color:#fff;border:1px solid #6a6a8a;border-radius:6px;padding:8px 14px;cursor:pointer">Decline</button>' +
+      '<button type="button" data-c="granted" style="background:#c9a84c;color:#1a1a2e;border:0;border-radius:6px;padding:8px 14px;font-weight:700;cursor:pointer">Accept</button>';
+    b.addEventListener("click", function (e) {
+      var v = e.target.getAttribute && e.target.getAttribute("data-c"); if (!v) return;
+      saveChoice(v); gtag("consent", "update", { analytics_storage: v }); b.remove();
+    });
+    document.body.appendChild(b);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", consentBanner); else consentBanner();
+  window.GrowthConsent = { reset: function () { try { localStorage.removeItem("g_consent"); } catch (e) {} consentBanner(); } };
   if (cfg.ga4) {
     var s = document.createElement("script"); s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + cfg.ga4; document.head.appendChild(s);
     gtag("js", new Date()); gtag("config", cfg.ga4);
   }
-  if (cfg.metaPixel) {
+  if (cfg.metaPixel && choice === "granted") {
     !function (f, b, e, v, n, t, x) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
       if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = "2.0"; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v;
       x = b.getElementsByTagName(e)[0]; x.parentNode.insertBefore(t, x); }(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
