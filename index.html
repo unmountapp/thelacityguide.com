@@ -80,7 +80,8 @@
 
   /* HERO */
   .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 60%, #0d2a5e 100%); padding: 80px 20px 60px; text-align: center; position: relative; overflow: hidden; }
-  .hero::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 60% 40%, rgba(240,180,41,0.07) 0%, transparent 70%); }
+  .hero::before { content:''; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at 60% 40%, rgba(240,180,41,0.07) 0%, transparent 70%); }
+  .hero > * { position: relative; }
   .hero-badge { display: inline-block; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: var(--text-muted); border-radius: 20px; padding: 6px 16px; font-size: 12px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 24px; }
   .hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; color: var(--white); line-height: 1.15; margin-bottom: 20px; }
   .hero h1 span { color: var(--gold); }
@@ -354,7 +355,7 @@
   <p class="hero-sub">Where to stay, where to eat, and how to get around one of the most spread-out cities in the world. Plus game-day guides for LA's big venues and a full hub for the 2028 Olympic and Paralympic Games.</p>
   <div class="hero-ctas">
     <a href="/neighborhoods/" class="btn-primary">🏘️ Find Your Neighborhood</a>
-    <a href="#la28" onclick="smoothNav('la28')" class="btn-secondary">LA28 Olympics Hub →</a>
+    <a href="#la28" onclick="smoothNav('la28'); return false;" class="btn-secondary">LA28 Olympics Hub →</a>
   </div>
   <div class="stats-bar">
     <div class="stat"><div class="stat-num">35+</div><div class="stat-label">Neighborhoods Covered</div></div>
