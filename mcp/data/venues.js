@@ -10,10 +10,10 @@ export const venues = {
     zone: "Inglewood / South Bay",
     coordinates: { lat: 33.9535, lng: -118.3392 },
     transport: {
-      metro: { line: "K Line", station: "Downtown Inglewood", walk: "About 1.5 mi; use the event-day shuttle (confirm at metro.net)" },
+      metro: { line: "C or K Line", station: "LAX/Metro Transit Center", walk: "Free SoFi Stadium Express from Bus Bay 8 on Rams, Chargers and Super Bowl game days (confirm at metro.net). Walking backup: Downtown Inglewood station, about 1.5 mi." },
       lax: { drive: "10 min", rideshare_est: "$12–18" },
-      downtown_la: { metro: "E Line to Expo/Crenshaw, then K Line to Downtown Inglewood", rideshare_est: "$28–40" },
-      santa_monica: { metro: "E Line to Expo/Crenshaw, then K Line to Downtown Inglewood", rideshare_est: "$30–45" },
+      downtown_la: { metro: "E Line to Expo/Crenshaw, then K Line to LAX/Metro Transit Center for the SoFi Stadium Express", rideshare_est: "$28–40" },
+      santa_monica: { metro: "E Line to Expo/Crenshaw, then K Line to LAX/Metro Transit Center for the SoFi Stadium Express", rideshare_est: "$30–45" },
       parking: "Limited event parking $40–60. Use Metro."
     },
     nearby: {
@@ -26,7 +26,7 @@ export const venues = {
       experiences: ["YouTube Theater (adjacent)", "Kia Forum (10 min walk)", "Hollywood Park Casino"]
     },
     tips: [
-      "Take Metro plus the event-day shuttle — rideshare surges sharply after big events",
+      "On game days take Metro to LAX/Metro Transit Center and the free SoFi Stadium Express — rideshare surges sharply after big events",
       "Gates open 90 min before events. Arrive early for best transit connection timing.",
       "SoFi has a fixed translucent canopy roof with open sides — dress for summer heat"
     ],
@@ -141,7 +141,7 @@ export const venues = {
     zone: "Inglewood / South Bay",
     coordinates: { lat: 33.9578, lng: -118.3418 },
     transport: {
-      metro: { line: "K Line", station: "Downtown Inglewood", walk: "About 1.5 mi; use event shuttles (confirm at metro.net)" },
+      metro: { line: "K Line", station: "Downtown Inglewood", walk: "About 1.5 mi; walk or rideshare. Games-time service to be announced (check metro.net)" },
       lax: { drive: "8 min", rideshare_est: "$10–15" },
       downtown_la: { metro: "E Line to Expo/Crenshaw, then K Line", rideshare_est: "$28–40" },
       parking: "Hollywood Park structures, $35–50"
@@ -157,7 +157,7 @@ export const venues = {
     tips: [
       "Brand new venue opened 2024 — the most modern arena at the Games",
       "Indoor, fully air-conditioned — the best venue for hot days",
-      "Shares Metro and shuttle routes with SoFi Stadium — expect crowds on double-event days"
+      "Next door to SoFi Stadium — expect crowds on double-event days"
     ],
     source_url: "https://thelacityguide.com/blog/la28-venue-guide"
   },
