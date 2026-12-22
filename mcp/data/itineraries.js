@@ -241,7 +241,7 @@ export const itineraries = {
         },
         evening: {
           activity: "Opening Ceremony at SoFi Stadium",
-          transport: "C Line to Hawthorne/Lennox, 15 min walk to SoFi",
+          transport: "E Line to Expo/Crenshaw, K Line to LAX/Metro Transit Center, then Metro's SoFi Stadium Express (Games-time service to be announced at metro.net)",
           tip: "Leave hotel by 4:30pm for a 7pm ceremony — transit is packed",
           booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp"
         }
@@ -302,7 +302,7 @@ export const itineraries = {
         },
         afternoon: {
           activity: "Gymnastics at Intuit Dome (Inglewood)",
-          transport: "E Line to DTLA, then C Line to Hawthorne/Lennox",
+          transport: "E Line to Expo/Crenshaw, then K Line to Downtown Inglewood (about 1.5 mi to the arena)",
           booking_url: "https://thelacityguide.com/blog/la28-venue-guide?ref=mcp"
         }
       },

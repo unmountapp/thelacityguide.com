@@ -271,7 +271,7 @@ function handleGetTransport(args) {
   response.olympic_transit_tips = [
     "Metro is free or discounted for ticket holders during the Games (TBC by LA28)",
     "Event-day surge pricing on rideshare apps will be 2–4x normal rates",
-    "The C Line (Green) is the workhorse for Inglewood venues — SoFi and Intuit Dome",
+    "For SoFi Stadium, ride the C or K Line to LAX/Metro Transit Center and take Metro's SoFi Stadium Express (Bus Bay 8); the K Line's Downtown Inglewood station is the walking backup for SoFi and Intuit Dome",
     "Book LAX FlyAway bus in advance for guaranteed $9.75 flat-rate ride to DTLA"
   ];
 

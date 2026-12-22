@@ -26,12 +26,23 @@ export const metroLines = {
     id: "C",
     name: "C Line (Green)",
     color: "#00A650",
-    runs: "Redondo Beach ↔ Norwalk (via LAX area)",
-    key_stops: ["Aviation/LAX", "Hawthorne/Lennox (SoFi/Intuit Dome)", "Harbor Freeway", "Willowbrook/Rosa Parks"],
+    runs: "Norwalk ↔ LAX/Metro Transit Center",
+    key_stops: ["LAX/Metro Transit Center", "Aviation/Imperial", "Harbor Freeway", "Willowbrook/Rosa Parks", "Norwalk"],
     frequency: "Every 15 min",
     first_last: "5am – 11:30pm (extended during Olympics)",
+    olympic_venues: ["sofi-stadium"],
+    tip: "Ends at LAX/Metro Transit Center, where Metro's free SoFi Stadium Express leaves from Bus Bay 8 on Rams, Chargers and Super Bowl game days. Transfer from the A Line at Willowbrook/Rosa Parks."
+  },
+  "K": {
+    id: "K",
+    name: "K Line (Crenshaw)",
+    color: "#E56DB1",
+    runs: "Expo/Crenshaw ↔ Redondo Beach (via LAX/Metro Transit Center)",
+    key_stops: ["Expo/Crenshaw", "Downtown Inglewood", "Westchester/Veterans", "LAX/Metro Transit Center", "Aviation/Century", "Redondo Beach"],
+    frequency: "Check metro.net",
+    first_last: "Check metro.net (extended service expected during Olympics)",
     olympic_venues: ["sofi-stadium", "intuit-dome"],
-    tip: "THE line for Inglewood venues. The LAX FlyAway bus connects to Aviation/LAX station — no rideshare needed from the airport."
+    tip: "The line for Inglewood venues. Ride to LAX/Metro Transit Center for the SoFi Stadium Express on game days; Downtown Inglewood station is about 1.5 mi from SoFi and Intuit Dome. Change from the E Line at Expo/Crenshaw."
   },
   "D": {
     id: "D",
@@ -77,10 +88,10 @@ export const laxRoutes = {
     booking_url: "https://thelacityguide.com/blog/how-to-get-around-la?ref=mcp"
   },
   to_sofi: {
-    best: "LAX FlyAway to Aviation/LAX, then walk or C Line",
-    description: "FlyAway to Aviation/LAX station, then C Line (10 min) or 15 min walk to SoFi/Intuit Dome",
-    time: "25–35 min total",
-    cost: "$9.75 FlyAway + $1.75 Metro",
+    best: "Free LAX shuttle to LAX/Metro Transit Center, then the SoFi Stadium Express",
+    description: "From the terminals, take LAX's free shuttle (signed Metro Connector; the LAX People Mover replaces it once open) to LAX/Metro Transit Center. On Rams, Chargers and Super Bowl game days, board Metro's free SoFi Stadium Express at Bus Bay 8, every 10 min or less from 3 hours before kickoff. Other days: Metro bus or rideshare (about 3 mi).",
+    cost: "Free (airport shuttle and SoFi Stadium Express); $1.75 Metro fare only if you ride a train or bus first",
+    source: "https://www.metro.net/riding/sofi-stadium/",
     booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp"
   },
   to_santa_monica: {
@@ -93,27 +104,29 @@ export const laxRoutes = {
     "Olympic surge pricing will be extreme — budget 2–3x normal rates during peak event times",
     "Use the LAX-it lot rideshare pickup zone (not Terminal 1–8 direct pickup)",
     "Lyft tends to be 10–20% cheaper than Uber at LAX",
-    "Consider FlyAway bus + Metro for all Inglewood events — faster and $60+ cheaper than rideshare"
+    "For SoFi game days, the free LAX shuttle + SoFi Stadium Express beats rideshare surge pricing"
   ]
 };
 
 export const venueTransitGuide = {
   "sofi-stadium": {
-    recommended: "C Line to Hawthorne/Lennox, 15 min walk",
+    recommended: "C or K Line to LAX/Metro Transit Center, then Metro's free SoFi Stadium Express from Bus Bay 8 (Rams, Chargers and Super Bowl game days; every 10 min or less from 3 hours before kickoff). Walking backup: K Line to Downtown Inglewood, about 1.5 mi.",
     avoid: "Driving — event-day parking fills early and roads close 2 hours before kickoff",
     travel_times: {
-      from_dtla: "45 min via C Line + transfer at Harbor Gateway TC",
-      from_lax: "15 min walk from Aviation/LAX or C Line",
-      from_santa_monica: "50 min via E + C lines",
-      from_long_beach: "45 min via A + C lines (transfer at Willowbrook)"
-    }
+      from_dtla: "E Line to Expo/Crenshaw, K Line to LAX/Metro Transit Center, then the SoFi Stadium Express",
+      from_lax: "Free LAX shuttle to LAX/Metro Transit Center, then the SoFi Stadium Express",
+      from_santa_monica: "E Line to Expo/Crenshaw, K Line to LAX/Metro Transit Center, then the SoFi Stadium Express",
+      from_long_beach: "A Line to Willowbrook/Rosa Parks, C Line to LAX/Metro Transit Center, then the SoFi Stadium Express"
+    },
+    games_note: "Metro's SoFi Stadium Express is published for NFL games. LA28 and Metro will announce Olympic service closer to 2028.",
+    source: "https://www.metro.net/riding/sofi-stadium/"
   },
   "intuit-dome": {
-    recommended: "Same as SoFi — C Line to Hawthorne/Lennox, 12 min walk",
+    recommended: "K Line to Downtown Inglewood, about 1.5 mi; walk or rideshare. Games-time service to be announced (check metro.net)",
     avoid: "Rideshare surge pricing during events",
     travel_times: {
-      from_dtla: "40 min via C Line",
-      from_lax: "10 min walk from Aviation/LAX"
+      from_dtla: "E Line to Expo/Crenshaw, then K Line to Downtown Inglewood",
+      from_lax: "Free LAX shuttle to LAX/Metro Transit Center, then K Line to Downtown Inglewood"
     }
   },
   "crypto-com-arena": {

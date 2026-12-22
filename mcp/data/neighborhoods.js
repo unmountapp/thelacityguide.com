@@ -114,7 +114,7 @@ export const neighborhoods = {
     best_for: ["SoFi Stadium / Intuit Dome events", "LAX proximity", "Avoiding traffic", "Budget stays near venues"],
     avoid_if: ["You want walkable restaurants and nightlife (limited outside the stadium campus)"],
     nearby_venues: ["sofi-stadium", "intuit-dome"],
-    metro_access: "Good — C Line (Green) with Hawthorne/Lennox station",
+    metro_access: "Good — K Line (Downtown Inglewood station) and C/K Lines at LAX/Metro Transit Center, where the SoFi Stadium Express leaves on game days",
     accommodation: {
       budget: { range: "$90–150/night", options: ["Various airport hotels with free shuttle"] },
       mid: { range: "$150–250/night", options: ["Marriott Los Angeles LAX", "Hilton LA Airport", "Renaissance LAX"] },
@@ -127,7 +127,7 @@ export const neighborhoods = {
       { name: "SoFi Stadium Tour", type: "Stadium", cost: "$30", booking_url: "https://thelacityguide.com/venues/sofi-stadium?ref=mcp" },
       { name: "Kenneth Hahn State Recreation Area", type: "Outdoors", cost: "Free", booking_url: "https://thelacityguide.com/blog/la-hiking-trails-outdoors-guide?ref=mcp" }
     ],
-    olympics_tip: "Stay here if your tickets are at SoFi or Intuit Dome. 10 min from LAX. Take the C Line for all event days.",
+    olympics_tip: "Stay here if your tickets are at SoFi or Intuit Dome. 10 min from LAX. On SoFi game days, take the C or K Line to LAX/Metro Transit Center for the SoFi Stadium Express.",
     source_url: "https://thelacityguide.com/neighborhoods/inglewood"
   },
 
