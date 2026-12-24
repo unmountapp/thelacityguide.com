@@ -18,8 +18,8 @@
     }
   },
   "viator": {
-    "enabled": false,
+    "enabled": true,
     "label": "Viator",
-    "sampleLink": ""
+    "sampleLink": "https://www.viator.com/Los-Angeles/d645-ttd?pid=P00295782&mcid=42383&medium=link"
   }
 }
