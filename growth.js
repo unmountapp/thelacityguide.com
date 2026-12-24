@@ -91,7 +91,7 @@
     if (!a) return;
     var partner = partnerOf(a.href);
     if (!partner) return;
-    var params = { partner: partner, placement: placementOf(a, a.href), page_path: location.pathname + location.hash, link_text: (a.textContent || "").trim().slice(0, 60) };
+    var params = { partner: partner, placement: placementOf(a, a.href), page_path: location.pathname + location.hash, link_text: (a.textContent || "").trim().slice(0, 60), monetized: /\bsponsored\b/.test(a.rel) ? "yes" : "no" };
     if (cfg.ga4) gtag("event", partner === "stripe_checkout" ? "begin_checkout" : "affiliate_click", Object.assign({ transport_type: "beacon" }, params));
     if (cfg.metaPixel) fbq("trackCustom", "AffiliateClick", params);
   }, true);

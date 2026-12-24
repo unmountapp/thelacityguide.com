@@ -1,0 +1,25 @@
+{
+  "_help": "Edit this file, then run: node tools/affiliate/build.mjs. Partner IDs are public by design (they appear in links). Never put passwords, API keys, tax or payout details here.",
+  "expedia": {
+    "enabled": true,
+    "label": "Expedia",
+    "links": {
+      "default": "https://expedia.com/affiliate/ejUxCPK",
+      "Inglewood": "https://expedia.com/affiliate/fhvkKOo",
+      "Downtown Los Angeles": "https://expedia.com/affiliate/sN5WrlN",
+      "Santa Monica": "https://expedia.com/affiliate/ZrGnM72",
+      "Hollywood": "https://expedia.com/affiliate/KvMvBnz",
+      "Koreatown": "https://expedia.com/affiliate/Fg7oEAQ",
+      "Pasadena": "https://expedia.com/affiliate/Y5Z3w5S",
+      "Long Beach": "https://expedia.com/affiliate/Ney11ar",
+      "Anaheim": "https://expedia.com/affiliate/2IRb4c5",
+      "Arcadia": "https://expedia.com/affiliate/RtKMLUW",
+      "Carson": "https://expedia.com/affiliate/TRJLEz1"
+    }
+  },
+  "viator": {
+    "enabled": false,
+    "label": "Viator",
+    "sampleLink": ""
+  }
+}
