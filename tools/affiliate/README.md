@@ -39,3 +39,13 @@ Put a slot where the button should go, then run the build:
 
 - One partner: set `enabled` to `false`, run the build, merge.
 - Everything: revert the merge commit on `main`.
+
+## Travelpayouts offers
+
+Create the link in Travelpayouts (Tools, Links), then paste the `https://tp.st/` link into `travelpayouts.offers.<name>.link` in `partners.json`. Put the offer on a page with:
+
+```
+<!-- aff:offer offer="pickups" place="lacityguide-my-page" title="Heading" --><!-- /aff -->
+```
+
+An offer with no link shows nothing. Do not install the Travelpayouts Drive script: it rewrites existing Viator and Expedia links.
