@@ -1,0 +1,59 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { cpSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { apply, expediaLink, lint, pages, render, run, viatorParams } from "./build.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
+const real = JSON.parse(readFileSync(join(ROOT, "tools/affiliate/partners.json"), "utf8"));
+const off = { expedia: { enabled: false, label: "Expedia", links: { default: "" } }, viator: { enabled: false, label: "Viator", sampleLink: "" } };
+// Made-up values. Tests never contact a partner site.
+const on = {
+  expedia: { enabled: true, label: "Expedia", links: { default: "https://expedia.com/affiliate/TESTLA", Inglewood: "https://expedia.com/affiliate/TESTING?x=1&y=2" } },
+  viator: { enabled: true, label: "Viator", sampleLink: "https://www.viator.com/tours/x?pid=P00000000&mcid=12345&medium=link" },
+};
+const stay = { place: "p", area: "Inglewood, California", look: "inline" };
+
+test("the site as committed is up to date and has no unsafe links", () => {
+  const r = run(ROOT, real, true);
+  assert.deepEqual(r.problems, []);
+  assert.equal(r.slots, 42);
+});
+test("disabled partners give plain links with no commission claim", () => {
+  const h = render("stay", stay, off);
+  assert.match(h, /booking\.com\/searchresults/); assert.doesNotMatch(h, /sponsored|commission/);
+  assert.equal(render("toursblock", { place: "p", title: "T" }, off), "");
+});
+test("enabled partners are labeled, sponsored and tracked", () => {
+  const h = render("stay", stay, on), v = render("toursblock", { place: "spot", title: "T" }, on);
+  for (const x of [h, v]) { assert.match(x, /rel="sponsored noopener"/); assert.match(x, /Affiliate link: we may earn/); }
+  assert.match(v, /pid=P00000000&amp;mcid=12345&amp;medium=link&amp;campaign=spot/);
+});
+test("Expedia links are used unaltered and fall back to the LA link", () => {
+  assert.equal(expediaLink(on, "Inglewood, California"), on.expedia.links.Inglewood);
+  assert.equal(expediaLink(on, "Pasadena, California"), on.expedia.links.default);
+});
+test("enabling a partner without a valid account link fails", () => {
+  assert.throws(() => viatorParams({ viator: { enabled: true, sampleLink: "" } }));
+  assert.throws(() => viatorParams({ viator: { enabled: true, sampleLink: "https://evil.example/?pid=P00000000&mcid=1" } }));
+  assert.throws(() => expediaLink({ expedia: { enabled: true, links: { default: "" } } }, "x"));
+  assert.throws(() => expediaLink({ expedia: { enabled: true, links: { default: "https://expedia.com.evil.example/a" } } }, "x"));
+});
+test("lint catches hand-pasted tracked links", () => {
+  assert.ok(lint('<a href="https://www.awin1.com/cread.php?awinmid=1">x</a>').length);
+  assert.ok(lint('<a rel="sponsored" href="https://www.viator.com/?pid=P00000000">x</a>').length);
+});
+test("turning partners on then off restores every page exactly (rollback)", () => {
+  const tmp = mkdtempSync(join(tmpdir(), "aff-"));
+  cpSync(ROOT, tmp, { recursive: true, filter: (s) => !/[\\/](\.git|node_modules)$/.test(s) });
+  const snap = () => pages(tmp).map((f) => readFileSync(f, "utf8"));
+  run(tmp, off, false); const a = snap();
+  const r = run(tmp, on, false); assert.deepEqual(r.problems, []); assert.equal(r.changed, 39);
+  run(tmp, off, false); assert.deepEqual(snap(), a);
+});
+test("disclosure page names only active partners", () => {
+  assert.match(render("disclosure", {}, off), /do not have any active/);
+  assert.match(render("disclosure", {}, on), /Expedia[\s\S]*Viator/);
+});

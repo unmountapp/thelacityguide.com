@@ -1,0 +1,25 @@
+{
+  "_help": "Edit this file, then run: node tools/affiliate/build.mjs. Partner IDs are public by design (they appear in links). Never put passwords, API keys, tax or payout details here.",
+  "expedia": {
+    "enabled": false,
+    "label": "Expedia",
+    "links": {
+      "default": "",
+      "Inglewood": "",
+      "Downtown Los Angeles": "",
+      "Santa Monica": "",
+      "Hollywood": "",
+      "Koreatown": "",
+      "Pasadena": "",
+      "Long Beach": "",
+      "Anaheim": "",
+      "Arcadia": "",
+      "Carson": ""
+    }
+  },
+  "viator": {
+    "enabled": false,
+    "label": "Viator",
+    "sampleLink": ""
+  }
+}
