@@ -24,6 +24,8 @@
     "awin1.com": "awin", "booking.com": "booking", "viator.com": "viator", "getyourguide.com": "getyourguide",
     "skyscanner.com": "skyscanner", "skyscanner.net": "skyscanner", "expedia.com": "expedia", "kayak.com": "kayak",
     "hotels.com": "hotels", "airbnb.com": "airbnb", "stubhub.com": "stubhub", "seatgeek.com": "seatgeek",
+    "airalo.tp.st": "airalo", "saily.tp.st": "saily", "kiwi.tp.st": "kiwi", "klook.tp.st": "klook", "tiqets.tp.st": "tiqets",
+    "qeeq.tp.st": "qeeq", "gettransfer.tp.st": "gettransfer", "tp.st": "welcomepickups",
     "buy.stripe.com": "stripe_checkout"
   };
 
