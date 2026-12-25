@@ -21,5 +21,32 @@
     "enabled": true,
     "label": "Viator",
     "sampleLink": "https://www.viator.com/Los-Angeles/d645-ttd?pid=P00295782&mcid=42383&medium=link"
+  },
+  "travelpayouts": {
+    "enabled": true,
+    "offers": {
+      "pickups": {
+        "label": "Welcome Pickups",
+        "what": "airport transfers",
+        "link": "https://tp.st/VvivyR4k",
+        "button": "Book an airport pickup with Welcome Pickups",
+        "text": "Prefer a driver booked before you land? Compare the price with a taxi or rideshare first."
+      },
+      "esim": {
+        "label": "Airalo",
+        "what": "travel eSIMs",
+        "link": "https://airalo.tp.st/aSPqliLh",
+        "button": "See US eSIM plans on Airalo",
+        "text": "An eSIM gives your phone US data without swapping your SIM card. Check that your phone is unlocked and supports eSIM before you buy.",
+        "verb": "buy"
+      },
+      "flights": {
+        "label": "Kiwi.com",
+        "what": "flights",
+        "link": "https://kiwi.tp.st/xeUCnEn7",
+        "button": "Search flights on Kiwi.com",
+        "text": "Compare fares, baggage and change rules with the airline's own site before you book."
+      }
+    }
   }
 }

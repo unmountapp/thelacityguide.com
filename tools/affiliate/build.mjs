@@ -10,6 +10,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const TOURS_URL = "https://www.viator.com/Los-Angeles/d645-ttd";
 const EXPEDIA_HOSTS = ["expedia.com", "hotels.com", "vrbo.com", "expedia.app.link"];
 export const NETWORK_HOSTS = ["awin1.com"];
+const TP_HOSTS = ["tp.st"];
 const SLOT = /<!-- aff:(\w+)((?: [\w-]+="[^"]*")*) -->([\s\S]*?)<!-- \/aff -->/g;
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
@@ -39,6 +40,15 @@ export function expediaLink(cfg, area) {
   return links[key || "default"];
 }
 
+// Travelpayouts short links are used exactly as pasted. An offer without a link shows nothing.
+export function tpOffer(cfg, name) {
+  const o = cfg.travelpayouts?.enabled && cfg.travelpayouts.offers[name];
+  if (!o || !o.link) return null;
+  let u; try { u = new URL(o.link); } catch { throw new Error(`travelpayouts: link for "${name}" is not a URL.`); }
+  if (u.protocol !== "https:" || !onHost(u.hostname, TP_HOSTS) || u.pathname.length < 2) throw new Error(`travelpayouts: link for "${name}" must be a https://tp.st/ link from the Travelpayouts dashboard.`);
+  return o;
+}
+
 const INLINE = "display:inline-block;padding:11px 24px;border-radius:6px;font-weight:600;font-size:.92rem;background:#c9a84c;color:#1a1a2e;text-decoration:none";
 function button(look, href, place, sponsored, text) {
   const style = look === "inline" ? `style="${INLINE}"` : `class="${look}"`;
@@ -62,10 +72,16 @@ export function render(kind, a, cfg) {
     if (kind === "tours") return button(a.look, u.href, a.place, !!v, text) + (v ? disclosure : "");
     return `<section data-growth="tours" style="max-width:800px;margin:40px auto;padding:28px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h2 style="font-size:1.2rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h2><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">Compare tours and tickets, and check the cancellation terms before you book.</p>${button("inline", u.href, a.place, true, text)}${disclosure}</section>`;
   }
+  if (kind === "offer") {
+    const o = tpOffer(cfg, a.offer);
+    if (!o) return "";
+    return `<section data-growth="${esc(a.offer)}" style="margin:32px 0;padding:24px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h3 style="font-size:1.15rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h3><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">${esc(o.text)}</p>${button("inline", o.link, a.place, true, o.button)}${o.verb ? disclosure.replace("if you book", "if you " + esc(o.verb)) : disclosure}</section>`;
+  }
   if (kind === "disclosure") {
     const on = [];
     if (cfg.expedia.enabled) on.push(`${esc(cfg.expedia.label)} (hotels), through the Expedia Group affiliate program`);
     if (cfg.viator.enabled) on.push("Viator (tours and activities), through the Viator Partner Program");
+    for (const n of Object.keys(cfg.travelpayouts?.offers || {})) { const o = tpOffer(cfg, n); if (o) on.push(`${esc(o.label)} (${esc(o.what)}), through Travelpayouts`); }
     return on.length
       ? `<p>Our affiliate links currently go to:</p><ul>${on.map((x) => `<li>${x}</li>`).join("")}</ul><p>Buttons that use these links are labeled "Affiliate link". Other booking links on the site earn us nothing.</p>`
       : `<p>We do not have any active affiliate links right now. Links to booking sites are there for convenience and earn us nothing. If that changes, we will name each partner here and label the links.</p>`;
@@ -83,7 +99,7 @@ export function lint(html) {
   for (const m of html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>/g)) {
     const href = m[1].replace(/&amp;/g, "&");
     let u; try { u = new URL(href, "https://thelacityguide.com"); } catch { continue; }
-    const tracked = onHost(u.hostname, NETWORK_HOSTS) || (onHost(u.hostname, ["viator.com"]) && u.searchParams.has("pid")) || (onHost(u.hostname, EXPEDIA_HOSTS) && /affiliate|camref|affcid/i.test(href));
+    const tracked = onHost(u.hostname, [...NETWORK_HOSTS, ...TP_HOSTS]) || (onHost(u.hostname, ["viator.com"]) && u.searchParams.has("pid")) || (onHost(u.hostname, EXPEDIA_HOSTS) && /affiliate|camref|affcid/i.test(href));
     if (onHost(u.hostname, NETWORK_HOSTS)) out.push("network link outside the config: " + u.hostname);
     if (tracked && !/rel="[^"]*\bsponsored\b/.test(m[0])) out.push("tracked link without rel=sponsored");
     if (tracked && bare.includes(m[0])) out.push("tracked link outside a managed slot");
@@ -111,7 +127,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const cfg = JSON.parse(readFileSync(join(HERE, "partners.json"), "utf8"));
     const check = process.argv.includes("--check");
     const r = run(join(HERE, "..", ".."), cfg, check);
-    console.log(`${r.slots} slots, ${r.changed} page(s) ${check ? "out of date" : "updated"}. Expedia ${cfg.expedia.enabled ? "ON" : "off"}, Viator ${cfg.viator.enabled ? "ON" : "off"}.`);
+    console.log(`${r.slots} slots, ${r.changed} page(s) ${check ? "out of date" : "updated"}. Expedia ${cfg.expedia.enabled ? "ON" : "off"}, Viator ${cfg.viator.enabled ? "ON" : "off"}, Travelpayouts ${cfg.travelpayouts?.enabled ? "ON" : "off"}.`);
     if (r.problems.length) { console.error(r.problems.join("\n")); process.exit(1); }
   } catch (e) { console.error("Error: " + e.message); process.exit(1); }
 }
