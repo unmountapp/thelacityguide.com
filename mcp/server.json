@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.unmountapp/la28-agent-kit",
+  "title": "LA28 Agent Kit",
+  "description": "Venue, transit, neighborhood and itinerary info for visitors to the LA 2028 Olympics.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thelacityguide.com",
+  "repository": {
+    "url": "https://github.com/unmountapp/thelacityguide.com",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://la28-agent-kit.thelacityguide.workers.dev/mcp"
+    }
+  ]
+}
