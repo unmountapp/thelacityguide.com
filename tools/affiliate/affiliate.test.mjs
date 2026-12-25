@@ -20,7 +20,7 @@ const stay = { place: "p", area: "Inglewood, California", look: "inline" };
 test("the site as committed is up to date and has no unsafe links", () => {
   const r = run(ROOT, real, true);
   assert.deepEqual(r.problems, []);
-  assert.equal(r.slots, 65);
+  assert.equal(r.slots, 71);
 });
 test("disabled partners give plain links with no commission claim", () => {
   const h = render("stay", stay, off);
@@ -65,7 +65,7 @@ test("turning partners on then off restores every page exactly (rollback)", () =
   cpSync(ROOT, tmp, { recursive: true, filter: (s) => !/[\\/](\.git|node_modules)$/.test(s) });
   const snap = () => pages(tmp).map((f) => readFileSync(f, "utf8"));
   run(tmp, off, false); const a = snap();
-  const r = run(tmp, on, false); assert.deepEqual(r.problems, []); assert.equal(r.changed, 51);
+  const r = run(tmp, on, false); assert.deepEqual(r.problems, []); assert.equal(r.changed, 53);
   run(tmp, off, false); assert.deepEqual(snap(), a);
 });
 test("disclosure page names only active partners", () => {
