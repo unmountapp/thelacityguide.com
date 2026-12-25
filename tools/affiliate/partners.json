@@ -46,7 +46,46 @@
         "link": "https://kiwi.tp.st/xeUCnEn7",
         "button": "Search flights on Kiwi.com",
         "text": "Compare fares, baggage and change rules with the airline's own site before you book."
+      },
+      "cars": {
+        "label": "QEEQ",
+        "what": "car rental",
+        "link": "https://qeeq.tp.st/xpPMQLT3",
+        "button": "Compare LAX car rentals on QEEQ",
+        "text": "A car helps most for day trips outside the city. Check the total price, deposit and insurance terms before you book."
+      },
+      "klook": {
+        "label": "Klook",
+        "what": "tours and tickets",
+        "link": "https://klook.tp.st/fXBoHSBv"
+      },
+      "tiqets": {
+        "label": "Tiqets",
+        "what": "attraction tickets",
+        "link": "https://tiqets.tp.st/zNpF2WGX"
+      },
+      "saily": {
+        "label": "Saily",
+        "what": "travel eSIMs",
+        "link": "https://saily.tp.st/EI1yKPoc"
+      },
+      "gettransfer": {
+        "label": "GetTransfer",
+        "what": "airport transfers",
+        "link": "https://gettransfer.tp.st/2ODv9YLS"
       }
+    },
+    "more": {
+      "tours": [
+        "klook",
+        "tiqets"
+      ],
+      "esim": [
+        "saily"
+      ],
+      "pickups": [
+        "gettransfer"
+      ]
     }
   }
 }
