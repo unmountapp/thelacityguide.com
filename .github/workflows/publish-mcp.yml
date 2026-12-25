@@ -2,10 +2,14 @@ name: Publish to MCP Registry
 
 # Publishes mcp/server.json to the Official MCP Registry
 # (registry.modelcontextprotocol.io) as io.github.unmountapp/la28-agent-kit.
-# Run by pushing a tag like mcp-v1.0.0. Bump "version" in mcp/server.json first.
+# Runs when mcp/server.json changes on main (or this branch), on tags like
+# mcp-v1.0.1, or by hand. Bump "version" in mcp/server.json for each new publish:
+# the registry rejects a version it already has.
 
 on:
   push:
+    branches: [main, mcp-registry-publish]
+    paths: [mcp/server.json, .github/workflows/publish-mcp.yml]
     tags: ["mcp-v*"]
   workflow_dispatch:
 
