@@ -56,6 +56,16 @@ function button(look, href, place, sponsored, text) {
 }
 const disclosure = `<p style="font-size:.82rem;margin:12px 0 0">Affiliate link: we may earn a commission if you book, at no extra cost to you. <a href="/disclosure/" style="display:inline;margin:0;padding:0;background:none;color:inherit;font-weight:inherit;text-decoration:underline">How we make money</a></p>`;
 
+const PLAIN = "display:inline;margin:0;padding:0;background:none;color:inherit;font-weight:600;text-decoration:underline";
+// Second-choice partners, shown as a small line under the main button.
+export function moreOptions(cfg, group, place) {
+  const names = (cfg.travelpayouts?.enabled && cfg.travelpayouts.more?.[group]) || [];
+  const links = names.map((n) => [n, tpOffer(cfg, n)]).filter(([, o]) => o)
+    .map(([n, o]) => `<a href="${esc(o.link)}" target="_blank" rel="sponsored noopener" data-placement="${esc(place)}-${esc(n)}" style="${PLAIN}">${esc(o.label)}</a>`);
+  return links.length ? `<p style="font-size:.88rem;line-height:1.9;margin:14px 0 0">Other options: ${links.join(" &middot; ")}</p>` : "";
+}
+const note = (more, verb = "book") => (more ? disclosure.replace("Affiliate link:", "Affiliate links:") : disclosure).replace("if you book", "if you " + esc(verb));
+
 export function render(kind, a, cfg) {
   if (kind === "stay") {
     const link = expediaLink(cfg, a.area);
@@ -69,13 +79,15 @@ export function render(kind, a, cfg) {
     const u = new URL(TOURS_URL);
     if (v) { u.searchParams.set("pid", v.pid); u.searchParams.set("mcid", v.mcid); u.searchParams.set("medium", "link"); u.searchParams.set("campaign", a.place); }
     const text = `Browse LA experiences on ${cfg.viator.label}`;
-    if (kind === "tours") return button(a.look, u.href, a.place, !!v, text) + (v ? disclosure : "");
-    return `<section data-growth="tours" style="max-width:800px;margin:40px auto;padding:28px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h2 style="font-size:1.2rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h2><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">Compare tours and tickets, and check the cancellation terms before you book.</p>${button("inline", u.href, a.place, true, text)}${disclosure}</section>`;
+    const more = v ? moreOptions(cfg, "tours", a.place) : "";
+    if (kind === "tours") return button(a.look, u.href, a.place, !!v, text) + (v ? more + note(more) : "");
+    return `<section data-growth="tours" style="max-width:800px;margin:40px auto;padding:28px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h2 style="font-size:1.2rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h2><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">Compare tours and tickets, and check the cancellation terms before you book.</p>${button("inline", u.href, a.place, true, text)}${more}${note(more)}</section>`;
   }
   if (kind === "offer") {
     const o = tpOffer(cfg, a.offer);
     if (!o) return "";
-    return `<section data-growth="${esc(a.offer)}" style="margin:32px 0;padding:24px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h3 style="font-size:1.15rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h3><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">${esc(o.text)}</p>${button("inline", o.link, a.place, true, o.button)}${o.verb ? disclosure.replace("if you book", "if you " + esc(o.verb)) : disclosure}</section>`;
+    const more = moreOptions(cfg, a.offer, a.place);
+    return `<section data-growth="${esc(a.offer)}" style="margin:32px 0;padding:24px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h3 style="font-size:1.15rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h3><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">${esc(o.text)}</p>${button("inline", o.link, a.place, true, o.button)}${more}${note(more, o.verb)}</section>`;
   }
   if (kind === "disclosure") {
     const on = [];
@@ -83,7 +95,7 @@ export function render(kind, a, cfg) {
     if (cfg.viator.enabled) on.push("Viator (tours and activities), through the Viator Partner Program");
     for (const n of Object.keys(cfg.travelpayouts?.offers || {})) { const o = tpOffer(cfg, n); if (o) on.push(`${esc(o.label)} (${esc(o.what)}), through Travelpayouts`); }
     return on.length
-      ? `<p>Our affiliate links currently go to:</p><ul>${on.map((x) => `<li>${x}</li>`).join("")}</ul><p>Buttons that use these links are labeled "Affiliate link". Other booking links on the site earn us nothing.</p>`
+      ? `<p>Our affiliate links currently go to:</p><ul>${on.map((x) => `<li>${x}</li>`).join("")}</ul><p>These links are labeled "Affiliate link" on the page. Other booking links on the site earn us nothing.</p>`
       : `<p>We do not have any active affiliate links right now. Links to booking sites are there for convenience and earn us nothing. If that changes, we will name each partner here and label the links.</p>`;
   }
   throw new Error("Unknown slot type: " + kind);

@@ -49,3 +49,5 @@ Create the link in Travelpayouts (Tools, Links), then paste the `https://tp.st/`
 ```
 
 An offer with no link shows nothing. Do not install the Travelpayouts Drive script: it rewrites existing Viator and Expedia links.
+
+Second-choice partners go in `travelpayouts.more`, keyed by `tours` or an offer name. They appear as an "Other options" line under the main button.
