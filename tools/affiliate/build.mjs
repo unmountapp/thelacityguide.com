@@ -75,7 +75,7 @@ export function render(kind, a, cfg) {
   if (kind === "offer") {
     const o = tpOffer(cfg, a.offer);
     if (!o) return "";
-    return `<section data-growth="${esc(a.offer)}" style="margin:32px 0;padding:24px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h3 style="font-size:1.15rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h3><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">${esc(o.text)}</p>${button("inline", o.link, a.place, true, o.button)}${disclosure}</section>`;
+    return `<section data-growth="${esc(a.offer)}" style="margin:32px 0;padding:24px;border-radius:12px;background:#1a1a2e;color:#fff;text-align:center;font-family:Inter,system-ui,sans-serif"><h3 style="font-size:1.15rem;font-weight:700;margin:0 0 8px;color:#fff">${esc(a.title)}</h3><p style="font-size:.92rem;color:#d5d9e8;margin:0 0 16px">${esc(o.text)}</p>${button("inline", o.link, a.place, true, o.button)}${o.verb ? disclosure.replace("if you book", "if you " + esc(o.verb)) : disclosure}</section>`;
   }
   if (kind === "disclosure") {
     const on = [];

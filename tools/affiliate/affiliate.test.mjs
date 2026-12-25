@@ -13,14 +13,14 @@ const off = { expedia: { enabled: false, label: "Expedia", links: { default: "" 
 const on = {
   expedia: { enabled: true, label: "Expedia", links: { default: "https://expedia.com/affiliate/TESTLA", Inglewood: "https://expedia.com/affiliate/TESTING?x=1&y=2" } },
   viator: { enabled: true, label: "Viator", sampleLink: "https://www.viator.com/tours/x?pid=P00000000&mcid=12345&medium=link" },
-  travelpayouts: { enabled: true, offers: { pickups: { label: "Rides", what: "rides", link: "https://tp.st/TEST", button: "b", text: "t" }, esim: { label: "E", what: "e", link: "", button: "b", text: "t" } } },
+  travelpayouts: { enabled: true, offers: { pickups: { label: "Rides", what: "rides", link: "https://tp.st/TEST", button: "b", text: "t" }, esim: { label: "E", what: "e", link: "", button: "b", text: "t" }, flights: { label: "F", what: "f", link: "https://f.tp.st/TEST", button: "b", text: "t" } } },
 };
 const stay = { place: "p", area: "Inglewood, California", look: "inline" };
 
 test("the site as committed is up to date and has no unsafe links", () => {
   const r = run(ROOT, real, true);
   assert.deepEqual(r.problems, []);
-  assert.equal(r.slots, 44);
+  assert.equal(r.slots, 62);
 });
 test("disabled partners give plain links with no commission claim", () => {
   const h = render("stay", stay, off);
@@ -58,7 +58,7 @@ test("turning partners on then off restores every page exactly (rollback)", () =
   cpSync(ROOT, tmp, { recursive: true, filter: (s) => !/[\\/](\.git|node_modules)$/.test(s) });
   const snap = () => pages(tmp).map((f) => readFileSync(f, "utf8"));
   run(tmp, off, false); const a = snap();
-  const r = run(tmp, on, false); assert.deepEqual(r.problems, []); assert.equal(r.changed, 41);
+  const r = run(tmp, on, false); assert.deepEqual(r.problems, []); assert.equal(r.changed, 50);
   run(tmp, off, false); assert.deepEqual(snap(), a);
 });
 test("disclosure page names only active partners", () => {
