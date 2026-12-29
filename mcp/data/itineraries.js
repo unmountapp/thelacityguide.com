@@ -271,7 +271,7 @@ export const itineraries = {
           cost: "Free"
         },
         evening: {
-          activity: "Basketball at Crypto.com Arena",
+          activity: "Gymnastics at Crypto.com Arena",
           transport: "Walk from DTLA or Pico Metro station",
           booking_url: "https://thelacityguide.com/venues/crypto-arena?ref=mcp"
         }

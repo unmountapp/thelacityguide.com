@@ -1,0 +1,34 @@
+name: Tell search engines about updated pages
+
+# Sends changed page addresses to IndexNow (Bing and others) after each publish.
+# Google does not use IndexNow. The key is public by design: it only proves that
+# this site sent the list. Run by hand to send every page.
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml", "05db63a082332ebfa867440c54331a91.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    env:
+      SITE: https://thelacityguide.com
+      KEY: 05db63a082332ebfa867440c54331a91
+      BEFORE: ${{ github.event.before }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Wait for the published site
+        run: |
+          for i in $(seq 1 20); do
+            [ "$(curl -fsS "$SITE/$KEY.txt")" = "$KEY" ] && exit 0
+            sleep 15
+          done
+          exit 1
+      - name: Send page addresses
+        run: python3 .github/scripts/indexnow.py

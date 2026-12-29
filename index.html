@@ -327,7 +327,7 @@
 <body>
 <!-- ALERT BAR -->
 <div class="alert-bar">
-  🏈 Heading to Super Bowl LXI at SoFi Stadium (Feb 14, 2027)? <a href="/events/super-bowl-lxi.html">Read our game-week guide</a> &bull; Looking for Olympic tickets? Only buy through <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a>.
+  🏈 Heading to Super Bowl LXI at SoFi Stadium (Feb 14, 2027)? <a href="/events/super-bowl-lxi.html">Read our game-week guide</a> or see <a href="/events/super-bowl-week-free-events.html">what's free without a ticket</a> &bull; Looking for Olympic tickets? Only buy through <a href="https://la28.org" target="_blank" rel="noopener">la28.org</a>.
 </div>
 
 <!-- NAV -->
@@ -524,7 +524,7 @@
         <div class="card-img">💰</div>
         <div class="card-body">
           <h3>Bel Air</h3>
-          <p>Gated estates, one iconic hotel, canyon drives, and the UCLA campus at the eastern edge. Almost entirely residential — limited food and transport options. Best for visitors who want exclusivity and have a car.</p>
+          <p>Gated estates, one iconic hotel, canyon drives, with the UCLA campus just to the south. Almost entirely residential — limited food and transport options. Best for visitors who want exclusivity and have a car.</p>
           <div class="tags"><span class="tag">Exclusive</span><span class="tag">Scenic</span><span class="tag">Quiet</span></div>
           <div class="transport-line">🚌 <span>Limited bus access; car strongly recommended</span></div>
         </div>
@@ -729,7 +729,7 @@
       <div class="transport-card">
         <div class="tc-icon">🚲</div>
         <h3>Metro Bike Share &amp; Scooters</h3>
-        <p>Metro Bike Share operates across LA with stations near many transit hubs. Particularly useful for the Venice–Santa Monica corridor. Bird and Lime scooters are available in beach areas. Helmet use is legally required in LA. Monthly passes available for Metro Bike.</p>
+        <p>Metro Bike Share operates across LA with stations near many transit hubs. Particularly useful for the Venice–Santa Monica corridor. Bird and Lime scooters are available in beach areas. California requires helmets for riders under 18, and we suggest one for everyone. Monthly passes available for Metro Bike.</p>
         <a href="https://bikeshare.metro.net" target="_blank" rel="noopener" class="official-link">→ Metro Bike info at bikeshare.metro.net</a>
       </div>
       <div class="transport-card">
@@ -776,9 +776,9 @@
     <div class="grid-2" style="margin-bottom:36px">
       <div class="card" id="la28-ticketing">
         <div class="card-body">
-          <div class="venue-sport">LA28 ticketing · Updated December 5, 2026</div>
+          <div class="venue-sport">LA28 ticketing · Updated December 28, 2026</div>
           <h3>Where ticket sales stand</h3>
-          <p>More than 4 million Olympic tickets sold in the first drop (spring 2026), and a second drop ran from August 2026. LA28 says the next general-public sale comes in 2027 on a first-come, first-served basis, and Paralympic tickets go on sale for the first time in 2027. Exact dates have not been announced. Hospitality packages are sold separately through LA28's official provider.</p>
+          <p>LA28 says more than 6 million Olympic tickets have been sold after two drops in 2026. LA28 says the next general-public sale comes in 2027 on a first-come, first-served basis, and Paralympic tickets go on sale for the first time in 2027. Exact dates have not been announced. Hospitality packages are sold separately through LA28's official provider.</p>
           <p style="margin-top:10px"><a href="/blog/how-to-buy-la28-olympics-tickets-2027.html" style="color:var(--gold)">How to buy LA28 tickets in 2027 →</a> &nbsp;·&nbsp; <a href="https://la28.org/en/faqs/when-are-tickets-going-on-sale-for-the-la28-olympic-and-paralympic-games.html" target="_blank" rel="noopener" style="color:var(--gold)">LA28 official ticket FAQ</a></p>
         </div>
       </div>
@@ -1673,16 +1673,6 @@ function submitEmailGate() {
 
 document.getElementById('trip-days').addEventListener('change', renderDayBlocks);
 
-
-// ========== PACKAGE TAB SWITCHER ==========
-function showPkg(tab) {
-  document.querySelectorAll('.pkg-panel').forEach(p => p.style.display = 'none');
-  const el = document.getElementById('pkg-' + tab);
-  if (el) el.style.display = 'block';
-  document.querySelectorAll('#pkg-tabs .filter-btn').forEach(b => {
-    b.classList.toggle('active', b.getAttribute('onclick').includes("'" + tab + "'"));
-  });
-}
 
 // ========== SAMPLE ITINERARIES ==========
 const sampleItineraries = {

@@ -110,7 +110,7 @@ export const neighborhoods = {
     id: "inglewood",
     name: "Inglewood",
     aka: ["Inglewood", "Hollywood Park area", "South Bay"],
-    vibe: "Rapidly developing venue district. The epicenter of the 2028 Games for track and gymnastics fans.",
+    vibe: "Rapidly developing venue district. Home to SoFi Stadium (LA28 swimming and shared Opening Ceremony) and Intuit Dome (basketball).",
     best_for: ["SoFi Stadium / Intuit Dome events", "LAX proximity", "Avoiding traffic", "Budget stays near venues"],
     avoid_if: ["You want walkable restaurants and nightlife (limited outside the stadium campus)"],
     nearby_venues: ["sofi-stadium", "intuit-dome"],
