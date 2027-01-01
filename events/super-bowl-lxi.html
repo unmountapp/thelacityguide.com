@@ -137,7 +137,7 @@ footer{background:#1a1a2e;color:#b0b8d0;padding:36px 24px 20px;margin-top:60px}
 </div>
 
 <div class="content-wrap">
-  <div class="disclaimer-box">⚠ Last updated: December 28, 2026. Event lineup from the NFL's official announcement; transit details from LA Metro. Buy tickets only through the official sellers named by the NFL and each event.</div>
+  <div class="disclaimer-box">⚠ Last updated: December 31, 2026. Event lineup from the NFL's official announcement; transit details from LA Metro. Buy tickets only through the official sellers named by the NFL and each event.</div>
   <div class="two-col">
     <div class="main-col">
       <a href="/#events" class="back-link">← All LA events</a>
@@ -180,6 +180,25 @@ footer{background:#1a1a2e;color:#b0b8d0;padding:36px 24px 20px;margin-top:60px}
           <li><strong>Hollywood</strong>: walking distance to Studio 61 concerts at the Palladium. <a href="/neighborhoods/hollywood.html">Hollywood guide</a></li>
         </ul>
         <p>Hotel prices near big events rise fast. Compare rates directly and check cancellation terms before you book.</p>
+      </div>
+      <div class="section-block" id="local-spotlight">
+        <style>.sp-tag{display:inline-block;background:#c9a84c;color:#1a1a2e;font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:99px;margin-bottom:8px}.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:14px}.sp-card{background:#fff;border:1px solid #e6e0d2;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}.sp-card img{width:100%!important;height:auto!important;aspect-ratio:16/9!important;object-fit:cover;display:block;margin:0!important}.sp-b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}.sp-k,.sp-ad{font-size:.88rem;color:#55556a}.sp-b h3{margin:0;font-size:1.15rem}.sp-go{margin-top:auto;padding-top:6px;font-weight:600}</style>
+        <span class="sp-tag">Local business spotlight</span>
+        <h2>Eat and Shop Local During Super Bowl Week</h2>
+        <p>Small businesses from Inglewood and South LA. Spotlights are free during Super Bowl LXI week and are not paid ads.</p>
+        <div class="sp-grid">
+          <article class="sp-card">
+            <img src="/images/spotlight/dulans-oxtails.jpg" alt="Oxtails with gravy, green beans, mac and cheese and cornbread muffins at Dulan's Soul Food Kitchen" width="1200" height="675" loading="lazy">
+            <div class="sp-b">
+              <span class="sp-k">Soul food · Inglewood &amp; South LA</span>
+              <h3>Dulan's Soul Food Kitchen</h3>
+              <p>A family-owned, Black-owned Los Angeles favorite serving fried chicken, oxtails, collard greens, mac and cheese, candied yams and cornbread muffins from recipes passed down through generations. Stop in for dine-in or takeout on game week, or book catering for your group.</p>
+              <span class="sp-ad">202 E. Manchester Blvd., Inglewood, CA 90301<br>1714 W. Century Blvd., Los Angeles, CA 90047</span>
+              <a class="sp-go" href="https://www.dulans-sfk.com/?utm_source=lasec_business_connect&amp;utm_medium=referral&amp;utm_campaign=super_bowl_2027&amp;utm_content=business_spotlight" target="_blank" rel="noopener" data-spotlight="dulans">Visit Dulan's website →</a>
+            </div>
+          </article>
+        </div>
+        <p style="font-size:.88rem;color:#55556a;margin-top:10px">Are you an Inglewood or South LA small business? <a href="/local-spotlight/">See how the free spotlight works</a>.</p>
       </div>
       <div class="section-block">
         <h2>Where to Eat Near SoFi</h2>
@@ -302,5 +321,6 @@ footer{background:#1a1a2e;color:#b0b8d0;padding:36px 24px 20px;margin-top:60px}
     </div>
   </div>
 </footer>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-spotlight]");if(a&&window.gtag)gtag("event","spotlight_click",{business:a.getAttribute("data-spotlight"),page:"super-bowl-lxi"});});</script>
 </body>
 </html>
